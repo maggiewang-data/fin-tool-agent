@@ -91,3 +91,16 @@ def test_evaluate_pipeline_end_to_end(db, tmp_path):
     evaluate.write_report(summary, {"model": "fake", "n_conversations": 4, "seed": 1, "n_companies": 3},
                           tmp_path / "report.md")
     assert "Recovery after tool error" in (tmp_path / "report.md").read_text()
+
+
+def test_thinking_blocks_are_passed_back_intact(db):
+    """Regression: models that think return thinking blocks with a signature;
+    dropping their content made the API reject the next request (400)."""
+    thinking = SimpleNamespace(type="thinking", thinking="Need AAA revenue.", signature="sig123")
+    client = Scripted([
+        resp(thinking, tool("t1", "get_metric", {"ticker": "AAA", "metric": "revenue", "fiscal_year": 2023})),
+        resp(text("ANSWER: 110000")),
+    ])
+    Agent(client, ToolBox(db)).ask("Alpha revenue 2023?")
+    sent_back = client.seen[1][1]["content"][0]
+    assert sent_back == {"type": "thinking", "thinking": "Need AAA revenue.", "signature": "sig123"}
