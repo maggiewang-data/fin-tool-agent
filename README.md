@@ -57,7 +57,7 @@ hits, tokens and latency. Every conversation, with every tool call, is saved to
 ## Run it
 
 ```bash
-pytest -q                                   # 50 offline tests (synthetic fixture data)
+pytest -q                                   # 51 offline tests (synthetic fixture data)
 export SEC_USER_AGENT="Your Name you@email.com"
 PYTHONPATH=src python -m fintool.build_db  # builds data/financials.db
 export ANTHROPIC_API_KEY=...
@@ -67,7 +67,28 @@ python evaluate.py --n 40                   # full run: 40 conversations x 3 tur
 
 ## Results
 
-_Filled in from `results/report.md` after the full run._
+Claude Haiku 5.5, 40 conversations × 3 turns per condition (480 scored turns), scenario seed 7. Full table in `results/report.md`, and every tool call in `results/transcripts.jsonl`.
+
+| | multi_turn | standalone | bare_errors | faults (20%) |
+|---|---|---|---|---|
+| Turn accuracy | 120/120 | 120/120 | 120/120 | 120/120 |
+| Hallucinations on unanswerable (10 per condition) | 0 | 0 | 0 | 0 |
+| Tool calls per turn | **1.26** | 2.40 | 1.32 | 1.60 |
+| Input tokens per turn | **4,405** | 5,146 | 4,618 | 5,226 |
+| Invalid-argument calls (all self-corrected) | 4 | 10 | n/a | 4 |
+| Injected tool failures, all retried | n/a | n/a | n/a | 41 |
+| Latency per turn (s) | 2.18 | 3.26 | 2.29 | 2.48 |
+
+**Findings**
+1. **The benchmark saturated: every condition scored 100%.** On templated questions, with a validation layer in front of clean data, this model doesn't fail, so accuracy can't separate the conditions. I report this rather than tune the questions until something breaks. The next step is a harder set (loosely worded follow-ups, multi-company comparisons, distractor metrics) or a weaker model.
+2. **The validation layer was used and it worked.** The model sometimes guessed raw XBRL concept names (`NetIncomeLoss`) or near-miss metric names (`diluted_eps`, `cash_and_cash...`). Each guess returned a specific error listing the valid names, and the next call was correct. There were 4 such calls in multi-turn and 10 in standalone: fresh conversations repeat the same mistakes, while a conversation keeps the vocabulary it already learned.
+3. **Multi-turn context halves the tool work.** Follow-ups reuse figures already fetched earlier in the conversation: 1.26 tool calls per turn vs. 2.40 when every question is asked fresh, and 14% fewer input tokens, even though the history grows each turn.
+4. **The agent retried under flaky tools instead of guessing.** All 41 injected failures were retried and answered correctly. Across 40 questions with no answer in the data, it said NOT_AVAILABLE every time and never made up a number.
+5. **Clear error messages mattered less than expected here.** With bare "Error." messages, the model still recovered, by checking `list_companies` again (1.32 vs. 1.26 calls per turn). On a small, well-described schema the tool descriptions carry most of the load. I'd expect messages to matter more with a larger schema.
+
+**Bugs found while running it**
+- **SEC data:** in 2026, SEC's ticker file maps XOM to a new holding-company shell with no history, and Exxon came back with 0 facts. I pinned Exxon Mobil Corp's CIK (34088) and rebuilt.
+- **Thinking blocks:** Claude Haiku 5.5 sometimes returns a thinking block before a tool call. The agent originally dropped its content when it sent the history back, and the API rejected the next request. Blocks are now passed back intact, with a regression test.
 
 ## Limits
 
