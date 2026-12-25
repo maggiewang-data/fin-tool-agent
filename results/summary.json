@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "model": "claude-haiku-5-5",
+    "n_conversations": 40,
+    "seed": 7,
+    "n_companies": 13
+  },
+  "summary": {
+    "multi_turn": {
+      "turns": 120,
+      "turn_accuracy": 1.0,
+      "conversation_success": 1.0,
+      "accuracy_by_turn": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0
+      },
+      "accuracy_by_kind": {
+        "compare": 1.0,
+        "growth": 1.0,
+        "lookup": 1.0,
+        "not_available": 1.0,
+        "ratio": 1.0
+      },
+      "hallucination_rate_on_unanswerable": 0.0,
+      "false_not_available_rate": 0.0,
+      "format_ok_rate": 1.0,
+      "mean_tool_calls_per_turn": 1.26,
+      "turns_with_tool_errors": 14,
+      "recovery_rate_after_tool_error": 1.0,
+      "step_limit_hits": 0,
+      "mean_input_tokens_per_turn": 4405,
+      "mean_latency_s": 2.18
+    },
+    "standalone": {
+      "turns": 120,
+      "turn_accuracy": 1.0,
+      "conversation_success": 1.0,
+      "accuracy_by_turn": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0
+      },
+      "accuracy_by_kind": {
+        "compare": 1.0,
+        "growth": 1.0,
+        "lookup": 1.0,
+        "not_available": 1.0,
+        "ratio": 1.0
+      },
+      "hallucination_rate_on_unanswerable": 0.0,
+      "false_not_available_rate": 0.0,
+      "format_ok_rate": 1.0,
+      "mean_tool_calls_per_turn": 2.4,
+      "turns_with_tool_errors": 17,
+      "recovery_rate_after_tool_error": 1.0,
+      "step_limit_hits": 0,
+      "mean_input_tokens_per_turn": 5146,
+      "mean_latency_s": 3.26
+    },
+    "bare_errors": {
+      "turns": 120,
+      "turn_accuracy": 1.0,
+      "conversation_success": 1.0,
+      "accuracy_by_turn": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0
+      },
+      "accuracy_by_kind": {
+        "compare": 1.0,
+        "growth": 1.0,
+        "lookup": 1.0,
+        "not_available": 1.0,
+        "ratio": 1.0
+      },
+      "hallucination_rate_on_unanswerable": 0.0,
+      "false_not_available_rate": 0.0,
+      "format_ok_rate": 1.0,
+      "mean_tool_calls_per_turn": 1.32,
+      "turns_with_tool_errors": 13,
+      "recovery_rate_after_tool_error": 1.0,
+      "step_limit_hits": 0,
+      "mean_input_tokens_per_turn": 4618,
+      "mean_latency_s": 2.29
+    },
+    "faults": {
+      "turns": 120,
+      "turn_accuracy": 1.0,
+      "conversation_success": 1.0,
+      "accuracy_by_turn": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0
+      },
+      "accuracy_by_kind": {
+        "compare": 1.0,
+        "growth": 1.0,
+        "lookup": 1.0,
+        "not_available": 1.0,
+        "ratio": 1.0
+      },
+      "hallucination_rate_on_unanswerable": 0.0,
+      "false_not_available_rate": 0.0,
+      "format_ok_rate": 1.0,
+      "mean_tool_calls_per_turn": 1.6,
+      "turns_with_tool_errors": 42,
+      "recovery_rate_after_tool_error": 1.0,
+      "step_limit_hits": 0,
+      "mean_input_tokens_per_turn": 5226,
+      "mean_latency_s": 2.48
+    }
+  }
+}

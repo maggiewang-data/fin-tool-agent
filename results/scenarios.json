@@ -1,0 +1,962 @@
+[
+  {
+    "id": "c000_year_hop",
+    "shape": "year_hop",
+    "turns": [
+      {
+        "question": "What was Walmart's revenue in fiscal 2021?",
+        "standalone": "What was Walmart's revenue in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 572754.0
+      },
+      {
+        "question": "And the year before?",
+        "standalone": "What was Walmart's revenue in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 559151.0
+      },
+      {
+        "question": "What was the percentage change between those two years?",
+        "standalone": "What was the percentage change in Walmart's revenue from fiscal 2020 to fiscal 2021?",
+        "kind": "growth",
+        "expected": 2.433
+      }
+    ]
+  },
+  {
+    "id": "c001_company_hop",
+    "shape": "company_hop",
+    "turns": [
+      {
+        "question": "What was Jpmorgan Chase's net income in fiscal 2022?",
+        "standalone": "What was Jpmorgan Chase's net income in fiscal 2022?",
+        "kind": "lookup",
+        "expected": 37700.0
+      },
+      {
+        "question": "How about Apple?",
+        "standalone": "What was Apple's net income in fiscal 2022?",
+        "kind": "lookup",
+        "expected": 99803.0
+      },
+      {
+        "question": "Which of the two was higher?",
+        "standalone": "Which was higher in fiscal 2022: Jpmorgan Chase's or Apple's net income?",
+        "kind": "compare",
+        "expected": "AAPL"
+      }
+    ]
+  },
+  {
+    "id": "c002_ratio",
+    "shape": "ratio",
+    "turns": [
+      {
+        "question": "What was Microsoft's net income in fiscal 2022?",
+        "standalone": "What was Microsoft's net income in fiscal 2022?",
+        "kind": "lookup",
+        "expected": 72738.0
+      },
+      {
+        "question": "And its revenue that year?",
+        "standalone": "What was Microsoft's revenue in fiscal 2022?",
+        "kind": "lookup",
+        "expected": 198270.0
+      },
+      {
+        "question": "So what was its net margin, in percent?",
+        "standalone": "What was Microsoft's net margin (net income / revenue) in fiscal 2022, in percent?",
+        "kind": "ratio",
+        "expected": 36.686
+      }
+    ]
+  },
+  {
+    "id": "c003_unanswerable",
+    "shape": "unanswerable",
+    "turns": [
+      {
+        "question": "What was Universal Electronics's total assets in fiscal 2022?",
+        "standalone": "What was Universal Electronics's total assets in fiscal 2022?",
+        "kind": "lookup",
+        "expected": 504.163
+      },
+      {
+        "question": "What was it back in 2017?",
+        "standalone": "What was Universal Electronics's total assets in fiscal 2017?",
+        "kind": "not_available",
+        "expected": "NOT_AVAILABLE"
+      },
+      {
+        "question": "OK. What was its total assets in fiscal 2021?",
+        "standalone": "What was Universal Electronics's total assets in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 510.348
+      }
+    ]
+  },
+  {
+    "id": "c004_year_hop",
+    "shape": "year_hop",
+    "turns": [
+      {
+        "question": "What was Walmart's cash and cash equivalents in fiscal 2023?",
+        "standalone": "What was Walmart's cash and cash equivalents in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 9867.0
+      },
+      {
+        "question": "And the year before?",
+        "standalone": "What was Walmart's cash and cash equivalents in fiscal 2022?",
+        "kind": "lookup",
+        "expected": 8625.0
+      },
+      {
+        "question": "What was the percentage change between those two years?",
+        "standalone": "What was the percentage change in Walmart's cash and cash equivalents from fiscal 2022 to fiscal 2023?",
+        "kind": "growth",
+        "expected": 14.4
+      }
+    ]
+  },
+  {
+    "id": "c005_company_hop",
+    "shape": "company_hop",
+    "turns": [
+      {
+        "question": "What was Pfizer's revenue in fiscal 2019?",
+        "standalone": "What was Pfizer's revenue in fiscal 2019?",
+        "kind": "lookup",
+        "expected": 40905.0
+      },
+      {
+        "question": "How about Amazon Com?",
+        "standalone": "What was Amazon Com's revenue in fiscal 2019?",
+        "kind": "lookup",
+        "expected": 280522.0
+      },
+      {
+        "question": "Which of the two was higher?",
+        "standalone": "Which was higher in fiscal 2019: Pfizer's or Amazon Com's revenue?",
+        "kind": "compare",
+        "expected": "AMZN"
+      }
+    ]
+  },
+  {
+    "id": "c006_ratio",
+    "shape": "ratio",
+    "turns": [
+      {
+        "question": "What was Apple's net income in fiscal 2023?",
+        "standalone": "What was Apple's net income in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 96995.0
+      },
+      {
+        "question": "And its revenue that year?",
+        "standalone": "What was Apple's revenue in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 383285.0
+      },
+      {
+        "question": "So what was its net margin, in percent?",
+        "standalone": "What was Apple's net margin (net income / revenue) in fiscal 2023, in percent?",
+        "kind": "ratio",
+        "expected": 25.306
+      }
+    ]
+  },
+  {
+    "id": "c007_unanswerable",
+    "shape": "unanswerable",
+    "turns": [
+      {
+        "question": "What was Microsoft's revenue in fiscal 2024?",
+        "standalone": "What was Microsoft's revenue in fiscal 2024?",
+        "kind": "lookup",
+        "expected": 245122.0
+      },
+      {
+        "question": "What was it back in 2014?",
+        "standalone": "What was Microsoft's revenue in fiscal 2014?",
+        "kind": "not_available",
+        "expected": "NOT_AVAILABLE"
+      },
+      {
+        "question": "OK. What was its revenue in fiscal 2023?",
+        "standalone": "What was Microsoft's revenue in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 211915.0
+      }
+    ]
+  },
+  {
+    "id": "c008_year_hop",
+    "shape": "year_hop",
+    "turns": [
+      {
+        "question": "What was Johnson Johnson's revenue in fiscal 2020?",
+        "standalone": "What was Johnson Johnson's revenue in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 82584.0
+      },
+      {
+        "question": "And the year before?",
+        "standalone": "What was Johnson Johnson's revenue in fiscal 2019?",
+        "kind": "lookup",
+        "expected": 82059.0
+      },
+      {
+        "question": "What was the percentage change between those two years?",
+        "standalone": "What was the percentage change in Johnson Johnson's revenue from fiscal 2019 to fiscal 2020?",
+        "kind": "growth",
+        "expected": 0.64
+      }
+    ]
+  },
+  {
+    "id": "c009_company_hop",
+    "shape": "company_hop",
+    "turns": [
+      {
+        "question": "What was Microsoft's cash and cash equivalents in fiscal 2020?",
+        "standalone": "What was Microsoft's cash and cash equivalents in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 14432.0
+      },
+      {
+        "question": "How about Pfizer?",
+        "standalone": "What was Pfizer's cash and cash equivalents in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 1786.0
+      },
+      {
+        "question": "Which of the two was higher?",
+        "standalone": "Which was higher in fiscal 2020: Microsoft's or Pfizer's cash and cash equivalents?",
+        "kind": "compare",
+        "expected": "MSFT"
+      }
+    ]
+  },
+  {
+    "id": "c010_ratio",
+    "shape": "ratio",
+    "turns": [
+      {
+        "question": "What was Exxon Mobil's net income in fiscal 2019?",
+        "standalone": "What was Exxon Mobil's net income in fiscal 2019?",
+        "kind": "lookup",
+        "expected": 14340.0
+      },
+      {
+        "question": "And its revenue that year?",
+        "standalone": "What was Exxon Mobil's revenue in fiscal 2019?",
+        "kind": "lookup",
+        "expected": 264938.0
+      },
+      {
+        "question": "So what was its net margin, in percent?",
+        "standalone": "What was Exxon Mobil's net margin (net income / revenue) in fiscal 2019, in percent?",
+        "kind": "ratio",
+        "expected": 5.413
+      }
+    ]
+  },
+  {
+    "id": "c011_unanswerable",
+    "shape": "unanswerable",
+    "turns": [
+      {
+        "question": "What was Apple's cash and cash equivalents in fiscal 2020?",
+        "standalone": "What was Apple's cash and cash equivalents in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 36010.0
+      },
+      {
+        "question": "What was it back in 2017?",
+        "standalone": "What was Apple's cash and cash equivalents in fiscal 2017?",
+        "kind": "not_available",
+        "expected": "NOT_AVAILABLE"
+      },
+      {
+        "question": "OK. What was its cash and cash equivalents in fiscal 2019?",
+        "standalone": "What was Apple's cash and cash equivalents in fiscal 2019?",
+        "kind": "lookup",
+        "expected": 39771.0
+      }
+    ]
+  },
+  {
+    "id": "c012_year_hop",
+    "shape": "year_hop",
+    "turns": [
+      {
+        "question": "What was Amazon Com's operating income in fiscal 2020?",
+        "standalone": "What was Amazon Com's operating income in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 22899.0
+      },
+      {
+        "question": "And the year before?",
+        "standalone": "What was Amazon Com's operating income in fiscal 2019?",
+        "kind": "lookup",
+        "expected": 14541.0
+      },
+      {
+        "question": "What was the percentage change between those two years?",
+        "standalone": "What was the percentage change in Amazon Com's operating income from fiscal 2019 to fiscal 2020?",
+        "kind": "growth",
+        "expected": 57.479
+      }
+    ]
+  },
+  {
+    "id": "c013_company_hop",
+    "shape": "company_hop",
+    "turns": [
+      {
+        "question": "What was Exxon Mobil's total assets in fiscal 2024?",
+        "standalone": "What was Exxon Mobil's total assets in fiscal 2024?",
+        "kind": "lookup",
+        "expected": 453475.0
+      },
+      {
+        "question": "How about Apple?",
+        "standalone": "What was Apple's total assets in fiscal 2024?",
+        "kind": "lookup",
+        "expected": 344085.0
+      },
+      {
+        "question": "Which of the two was higher?",
+        "standalone": "Which was higher in fiscal 2024: Exxon Mobil's or Apple's total assets?",
+        "kind": "compare",
+        "expected": "XOM"
+      }
+    ]
+  },
+  {
+    "id": "c014_ratio",
+    "shape": "ratio",
+    "turns": [
+      {
+        "question": "What was Universal Electronics's net income in fiscal 2020?",
+        "standalone": "What was Universal Electronics's net income in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 38.572
+      },
+      {
+        "question": "And its revenue that year?",
+        "standalone": "What was Universal Electronics's revenue in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 614.68
+      },
+      {
+        "question": "So what was its net margin, in percent?",
+        "standalone": "What was Universal Electronics's net margin (net income / revenue) in fiscal 2020, in percent?",
+        "kind": "ratio",
+        "expected": 6.275
+      }
+    ]
+  },
+  {
+    "id": "c015_unanswerable",
+    "shape": "unanswerable",
+    "turns": [
+      {
+        "question": "What was Pfizer's total liabilities in fiscal 2021?",
+        "standalone": "What was Pfizer's total liabilities in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 104013.0
+      },
+      {
+        "question": "What about its operating income?",
+        "standalone": "What was Pfizer's operating income in fiscal 2021?",
+        "kind": "not_available",
+        "expected": "NOT_AVAILABLE"
+      },
+      {
+        "question": "OK. What was its total liabilities in fiscal 2020?",
+        "standalone": "What was Pfizer's total liabilities in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 90756.0
+      }
+    ]
+  },
+  {
+    "id": "c016_year_hop",
+    "shape": "year_hop",
+    "turns": [
+      {
+        "question": "What was Apple's total assets in fiscal 2023?",
+        "standalone": "What was Apple's total assets in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 353514.0
+      },
+      {
+        "question": "And the year before?",
+        "standalone": "What was Apple's total assets in fiscal 2022?",
+        "kind": "lookup",
+        "expected": 346747.0
+      },
+      {
+        "question": "What was the percentage change between those two years?",
+        "standalone": "What was the percentage change in Apple's total assets from fiscal 2022 to fiscal 2023?",
+        "kind": "growth",
+        "expected": 1.952
+      }
+    ]
+  },
+  {
+    "id": "c017_company_hop",
+    "shape": "company_hop",
+    "turns": [
+      {
+        "question": "What was Alphabet's revenue in fiscal 2020?",
+        "standalone": "What was Alphabet's revenue in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 182527.0
+      },
+      {
+        "question": "How about Coca Cola?",
+        "standalone": "What was Coca Cola's revenue in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 33014.0
+      },
+      {
+        "question": "Which of the two was higher?",
+        "standalone": "Which was higher in fiscal 2020: Alphabet's or Coca Cola's revenue?",
+        "kind": "compare",
+        "expected": "GOOGL"
+      }
+    ]
+  },
+  {
+    "id": "c018_ratio",
+    "shape": "ratio",
+    "turns": [
+      {
+        "question": "What was Amazon Com's net income in fiscal 2019?",
+        "standalone": "What was Amazon Com's net income in fiscal 2019?",
+        "kind": "lookup",
+        "expected": 11588.0
+      },
+      {
+        "question": "And its revenue that year?",
+        "standalone": "What was Amazon Com's revenue in fiscal 2019?",
+        "kind": "lookup",
+        "expected": 280522.0
+      },
+      {
+        "question": "So what was its net margin, in percent?",
+        "standalone": "What was Amazon Com's net margin (net income / revenue) in fiscal 2019, in percent?",
+        "kind": "ratio",
+        "expected": 4.131
+      }
+    ]
+  },
+  {
+    "id": "c019_unanswerable",
+    "shape": "unanswerable",
+    "turns": [
+      {
+        "question": "What was Johnson Johnson's cash and cash equivalents in fiscal 2023?",
+        "standalone": "What was Johnson Johnson's cash and cash equivalents in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 21859.0
+      },
+      {
+        "question": "What about its operating income?",
+        "standalone": "What was Johnson Johnson's operating income in fiscal 2023?",
+        "kind": "not_available",
+        "expected": "NOT_AVAILABLE"
+      },
+      {
+        "question": "OK. What was its cash and cash equivalents in fiscal 2022?",
+        "standalone": "What was Johnson Johnson's cash and cash equivalents in fiscal 2022?",
+        "kind": "lookup",
+        "expected": 12889.0
+      }
+    ]
+  },
+  {
+    "id": "c020_year_hop",
+    "shape": "year_hop",
+    "turns": [
+      {
+        "question": "What was Exxon Mobil's total liabilities in fiscal 2022?",
+        "standalone": "What was Exxon Mobil's total liabilities in fiscal 2022?",
+        "kind": "lookup",
+        "expected": 166594.0
+      },
+      {
+        "question": "And the year before?",
+        "standalone": "What was Exxon Mobil's total liabilities in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 163240.0
+      },
+      {
+        "question": "What was the percentage change between those two years?",
+        "standalone": "What was the percentage change in Exxon Mobil's total liabilities from fiscal 2021 to fiscal 2022?",
+        "kind": "growth",
+        "expected": 2.055
+      }
+    ]
+  },
+  {
+    "id": "c021_company_hop",
+    "shape": "company_hop",
+    "turns": [
+      {
+        "question": "What was Nvidia's total liabilities in fiscal 2024?",
+        "standalone": "What was Nvidia's total liabilities in fiscal 2024?",
+        "kind": "lookup",
+        "expected": 32274.0
+      },
+      {
+        "question": "How about Microsoft?",
+        "standalone": "What was Microsoft's total liabilities in fiscal 2024?",
+        "kind": "lookup",
+        "expected": 231203.0
+      },
+      {
+        "question": "Which of the two was higher?",
+        "standalone": "Which was higher in fiscal 2024: Nvidia's or Microsoft's total liabilities?",
+        "kind": "compare",
+        "expected": "MSFT"
+      }
+    ]
+  },
+  {
+    "id": "c022_ratio",
+    "shape": "ratio",
+    "turns": [
+      {
+        "question": "What was Universal Electronics's net income in fiscal 2021?",
+        "standalone": "What was Universal Electronics's net income in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 5.301
+      },
+      {
+        "question": "And its revenue that year?",
+        "standalone": "What was Universal Electronics's revenue in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 601.602
+      },
+      {
+        "question": "So what was its net margin, in percent?",
+        "standalone": "What was Universal Electronics's net margin (net income / revenue) in fiscal 2021, in percent?",
+        "kind": "ratio",
+        "expected": 0.881
+      }
+    ]
+  },
+  {
+    "id": "c023_unanswerable",
+    "shape": "unanswerable",
+    "turns": [
+      {
+        "question": "What was Pfizer's net income in fiscal 2024?",
+        "standalone": "What was Pfizer's net income in fiscal 2024?",
+        "kind": "lookup",
+        "expected": 8031.0
+      },
+      {
+        "question": "What was it back in 2015?",
+        "standalone": "What was Pfizer's net income in fiscal 2015?",
+        "kind": "not_available",
+        "expected": "NOT_AVAILABLE"
+      },
+      {
+        "question": "OK. What was its net income in fiscal 2023?",
+        "standalone": "What was Pfizer's net income in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 2119.0
+      }
+    ]
+  },
+  {
+    "id": "c024_year_hop",
+    "shape": "year_hop",
+    "turns": [
+      {
+        "question": "What was Microsoft's operating income in fiscal 2024?",
+        "standalone": "What was Microsoft's operating income in fiscal 2024?",
+        "kind": "lookup",
+        "expected": 109433.0
+      },
+      {
+        "question": "And the year before?",
+        "standalone": "What was Microsoft's operating income in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 88523.0
+      },
+      {
+        "question": "What was the percentage change between those two years?",
+        "standalone": "What was the percentage change in Microsoft's operating income from fiscal 2023 to fiscal 2024?",
+        "kind": "growth",
+        "expected": 23.621
+      }
+    ]
+  },
+  {
+    "id": "c025_company_hop",
+    "shape": "company_hop",
+    "turns": [
+      {
+        "question": "What was Microsoft's revenue in fiscal 2024?",
+        "standalone": "What was Microsoft's revenue in fiscal 2024?",
+        "kind": "lookup",
+        "expected": 245122.0
+      },
+      {
+        "question": "How about Exxon Mobil?",
+        "standalone": "What was Exxon Mobil's revenue in fiscal 2024?",
+        "kind": "lookup",
+        "expected": 349585.0
+      },
+      {
+        "question": "Which of the two was higher?",
+        "standalone": "Which was higher in fiscal 2024: Microsoft's or Exxon Mobil's revenue?",
+        "kind": "compare",
+        "expected": "XOM"
+      }
+    ]
+  },
+  {
+    "id": "c026_ratio",
+    "shape": "ratio",
+    "turns": [
+      {
+        "question": "What was Microsoft's net income in fiscal 2020?",
+        "standalone": "What was Microsoft's net income in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 44281.0
+      },
+      {
+        "question": "And its revenue that year?",
+        "standalone": "What was Microsoft's revenue in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 143015.0
+      },
+      {
+        "question": "So what was its net margin, in percent?",
+        "standalone": "What was Microsoft's net margin (net income / revenue) in fiscal 2020, in percent?",
+        "kind": "ratio",
+        "expected": 30.962
+      }
+    ]
+  },
+  {
+    "id": "c027_unanswerable",
+    "shape": "unanswerable",
+    "turns": [
+      {
+        "question": "What was Exxon Mobil's revenue in fiscal 2023?",
+        "standalone": "What was Exxon Mobil's revenue in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 344582.0
+      },
+      {
+        "question": "What about its operating income?",
+        "standalone": "What was Exxon Mobil's operating income in fiscal 2023?",
+        "kind": "not_available",
+        "expected": "NOT_AVAILABLE"
+      },
+      {
+        "question": "OK. What was its revenue in fiscal 2022?",
+        "standalone": "What was Exxon Mobil's revenue in fiscal 2022?",
+        "kind": "lookup",
+        "expected": 413680.0
+      }
+    ]
+  },
+  {
+    "id": "c028_year_hop",
+    "shape": "year_hop",
+    "turns": [
+      {
+        "question": "What was Alphabet's cash and cash equivalents in fiscal 2021?",
+        "standalone": "What was Alphabet's cash and cash equivalents in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 20945.0
+      },
+      {
+        "question": "And the year before?",
+        "standalone": "What was Alphabet's cash and cash equivalents in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 26465.0
+      },
+      {
+        "question": "What was the percentage change between those two years?",
+        "standalone": "What was the percentage change in Alphabet's cash and cash equivalents from fiscal 2020 to fiscal 2021?",
+        "kind": "growth",
+        "expected": -20.858
+      }
+    ]
+  },
+  {
+    "id": "c029_company_hop",
+    "shape": "company_hop",
+    "turns": [
+      {
+        "question": "What was Alphabet's R&D expense in fiscal 2023?",
+        "standalone": "What was Alphabet's R&D expense in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 45427.0
+      },
+      {
+        "question": "How about Nvidia?",
+        "standalone": "What was Nvidia's R&D expense in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 8675.0
+      },
+      {
+        "question": "Which of the two was higher?",
+        "standalone": "Which was higher in fiscal 2023: Alphabet's or Nvidia's R&D expense?",
+        "kind": "compare",
+        "expected": "GOOGL"
+      }
+    ]
+  },
+  {
+    "id": "c030_ratio",
+    "shape": "ratio",
+    "turns": [
+      {
+        "question": "What was Coca Cola's net income in fiscal 2021?",
+        "standalone": "What was Coca Cola's net income in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 9771.0
+      },
+      {
+        "question": "And its revenue that year?",
+        "standalone": "What was Coca Cola's revenue in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 38655.0
+      },
+      {
+        "question": "So what was its net margin, in percent?",
+        "standalone": "What was Coca Cola's net margin (net income / revenue) in fiscal 2021, in percent?",
+        "kind": "ratio",
+        "expected": 25.277
+      }
+    ]
+  },
+  {
+    "id": "c031_unanswerable",
+    "shape": "unanswerable",
+    "turns": [
+      {
+        "question": "What was Amazon Com's net income in fiscal 2022?",
+        "standalone": "What was Amazon Com's net income in fiscal 2022?",
+        "kind": "lookup",
+        "expected": -2722.0
+      },
+      {
+        "question": "What was it back in 2016?",
+        "standalone": "What was Amazon Com's net income in fiscal 2016?",
+        "kind": "not_available",
+        "expected": "NOT_AVAILABLE"
+      },
+      {
+        "question": "OK. What was its net income in fiscal 2021?",
+        "standalone": "What was Amazon Com's net income in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 33364.0
+      }
+    ]
+  },
+  {
+    "id": "c032_year_hop",
+    "shape": "year_hop",
+    "turns": [
+      {
+        "question": "What was Microsoft's net income in fiscal 2021?",
+        "standalone": "What was Microsoft's net income in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 61271.0
+      },
+      {
+        "question": "And the year before?",
+        "standalone": "What was Microsoft's net income in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 44281.0
+      },
+      {
+        "question": "What was the percentage change between those two years?",
+        "standalone": "What was the percentage change in Microsoft's net income from fiscal 2020 to fiscal 2021?",
+        "kind": "growth",
+        "expected": 38.369
+      }
+    ]
+  },
+  {
+    "id": "c033_company_hop",
+    "shape": "company_hop",
+    "turns": [
+      {
+        "question": "What was Pfizer's revenue in fiscal 2021?",
+        "standalone": "What was Pfizer's revenue in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 81288.0
+      },
+      {
+        "question": "How about Johnson Johnson?",
+        "standalone": "What was Johnson Johnson's revenue in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 78740.0
+      },
+      {
+        "question": "Which of the two was higher?",
+        "standalone": "Which was higher in fiscal 2021: Pfizer's or Johnson Johnson's revenue?",
+        "kind": "compare",
+        "expected": "PFE"
+      }
+    ]
+  },
+  {
+    "id": "c034_ratio",
+    "shape": "ratio",
+    "turns": [
+      {
+        "question": "What was Johnson Johnson's net income in fiscal 2020?",
+        "standalone": "What was Johnson Johnson's net income in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 14714.0
+      },
+      {
+        "question": "And its revenue that year?",
+        "standalone": "What was Johnson Johnson's revenue in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 82584.0
+      },
+      {
+        "question": "So what was its net margin, in percent?",
+        "standalone": "What was Johnson Johnson's net margin (net income / revenue) in fiscal 2020, in percent?",
+        "kind": "ratio",
+        "expected": 17.817
+      }
+    ]
+  },
+  {
+    "id": "c035_unanswerable",
+    "shape": "unanswerable",
+    "turns": [
+      {
+        "question": "What was Bank Of's revenue in fiscal 2020?",
+        "standalone": "What was Bank Of's revenue in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 85528.0
+      },
+      {
+        "question": "What about its R&D expense?",
+        "standalone": "What was Bank Of's R&D expense in fiscal 2020?",
+        "kind": "not_available",
+        "expected": "NOT_AVAILABLE"
+      },
+      {
+        "question": "OK. What was its revenue in fiscal 2019?",
+        "standalone": "What was Bank Of's revenue in fiscal 2019?",
+        "kind": "lookup",
+        "expected": 91244.0
+      }
+    ]
+  },
+  {
+    "id": "c036_year_hop",
+    "shape": "year_hop",
+    "turns": [
+      {
+        "question": "What was Microsoft's revenue in fiscal 2022?",
+        "standalone": "What was Microsoft's revenue in fiscal 2022?",
+        "kind": "lookup",
+        "expected": 198270.0
+      },
+      {
+        "question": "And the year before?",
+        "standalone": "What was Microsoft's revenue in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 168088.0
+      },
+      {
+        "question": "What was the percentage change between those two years?",
+        "standalone": "What was the percentage change in Microsoft's revenue from fiscal 2021 to fiscal 2022?",
+        "kind": "growth",
+        "expected": 17.956
+      }
+    ]
+  },
+  {
+    "id": "c037_company_hop",
+    "shape": "company_hop",
+    "turns": [
+      {
+        "question": "What was Coca Cola's cash and cash equivalents in fiscal 2023?",
+        "standalone": "What was Coca Cola's cash and cash equivalents in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 9366.0
+      },
+      {
+        "question": "How about Nvidia?",
+        "standalone": "What was Nvidia's cash and cash equivalents in fiscal 2023?",
+        "kind": "lookup",
+        "expected": 7280.0
+      },
+      {
+        "question": "Which of the two was higher?",
+        "standalone": "Which was higher in fiscal 2023: Coca Cola's or Nvidia's cash and cash equivalents?",
+        "kind": "compare",
+        "expected": "KO"
+      }
+    ]
+  },
+  {
+    "id": "c038_ratio",
+    "shape": "ratio",
+    "turns": [
+      {
+        "question": "What was Johnson Johnson's net income in fiscal 2020?",
+        "standalone": "What was Johnson Johnson's net income in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 14714.0
+      },
+      {
+        "question": "And its revenue that year?",
+        "standalone": "What was Johnson Johnson's revenue in fiscal 2020?",
+        "kind": "lookup",
+        "expected": 82584.0
+      },
+      {
+        "question": "So what was its net margin, in percent?",
+        "standalone": "What was Johnson Johnson's net margin (net income / revenue) in fiscal 2020, in percent?",
+        "kind": "ratio",
+        "expected": 17.817
+      }
+    ]
+  },
+  {
+    "id": "c039_unanswerable",
+    "shape": "unanswerable",
+    "turns": [
+      {
+        "question": "What was Microsoft's diluted EPS in fiscal 2022?",
+        "standalone": "What was Microsoft's diluted EPS in fiscal 2022?",
+        "kind": "lookup",
+        "expected": 9.65
+      },
+      {
+        "question": "What was it back in 2014?",
+        "standalone": "What was Microsoft's diluted EPS in fiscal 2014?",
+        "kind": "not_available",
+        "expected": "NOT_AVAILABLE"
+      },
+      {
+        "question": "OK. What was its diluted EPS in fiscal 2021?",
+        "standalone": "What was Microsoft's diluted EPS in fiscal 2021?",
+        "kind": "lookup",
+        "expected": 8.05
+      }
+    ]
+  }
+]

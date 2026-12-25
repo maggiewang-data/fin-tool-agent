@@ -1,0 +1,481 @@
+condition,conversation,shape,turn,kind,question,expected,extracted,correct,said_not_available,format_ok,hallucinated,n_tool_calls,n_tool_errors,n_injected_faults,recovered,hit_step_limit,steps,input_tokens,output_tokens,latency_s
+multi_turn,c000_year_hop,year_hop,1,lookup,What was Walmart's revenue in fiscal 2021?,572754.0,572754,True,False,True,False,2,0,0,False,False,3,4734,210,2.77
+multi_turn,c000_year_hop,year_hop,2,lookup,And the year before?,559151.0,559151,True,False,True,False,1,0,0,False,False,2,4164,149,1.56
+multi_turn,c000_year_hop,year_hop,3,growth,What was the percentage change between those two years?,2.433,2.43,True,False,True,False,1,0,0,False,False,2,4598,122,1.74
+multi_turn,c001_company_hop,company_hop,1,lookup,What was Jpmorgan Chase's net income in fiscal 2022?,37700.0,37700,True,False,True,False,2,0,0,False,False,3,4787,360,3.03
+multi_turn,c001_company_hop,company_hop,2,lookup,How about Apple?,99803.0,99803,True,False,True,False,1,0,0,False,False,2,4499,162,1.66
+multi_turn,c001_company_hop,company_hop,3,compare,Which of the two was higher?,AAPL,AAPL,True,False,True,False,0,0,0,False,False,1,2433,174,1.34
+multi_turn,c002_ratio,ratio,1,lookup,What was Microsoft's net income in fiscal 2022?,72738.0,72738,True,False,True,False,2,1,0,True,False,3,4022,489,3.81
+multi_turn,c002_ratio,ratio,2,lookup,And its revenue that year?,198270.0,198270,True,False,True,False,1,0,0,False,False,2,3928,166,1.74
+multi_turn,c002_ratio,ratio,3,ratio,"So what was its net margin, in percent?",36.686,36.7,True,False,True,False,1,0,0,False,False,2,4406,189,1.76
+multi_turn,c003_unanswerable,unanswerable,1,lookup,What was Universal Electronics's total assets in fiscal 2022?,504.163,504.163,True,False,True,False,2,0,0,False,False,3,4780,232,2.44
+multi_turn,c003_unanswerable,unanswerable,2,not_available,What was it back in 2017?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,4239,275,2.23
+multi_turn,c003_unanswerable,unanswerable,3,lookup,OK. What was its total assets in fiscal 2021?,510.348,510.348,True,False,True,False,1,0,0,False,False,2,4895,156,1.6
+multi_turn,c004_year_hop,year_hop,1,lookup,What was Walmart's cash and cash equivalents in fiscal 2023?,9867.0,9867,True,False,True,False,2,0,0,False,False,3,4718,207,2.83
+multi_turn,c004_year_hop,year_hop,2,lookup,And the year before?,8625.0,8625,True,False,True,False,1,0,0,False,False,2,4214,179,1.86
+multi_turn,c004_year_hop,year_hop,3,growth,What was the percentage change between those two years?,14.4,14.4,True,False,True,False,1,0,0,False,False,2,4723,130,1.44
+multi_turn,c005_company_hop,company_hop,1,lookup,What was Pfizer's revenue in fiscal 2019?,40905.0,40905,True,False,True,False,2,0,0,False,False,3,4859,262,2.88
+multi_turn,c005_company_hop,company_hop,2,lookup,How about Amazon Com?,280522.0,280522,True,False,True,False,1,0,0,False,False,2,4340,160,1.54
+multi_turn,c005_company_hop,company_hop,3,compare,Which of the two was higher?,AMZN,AMZN,True,False,True,False,0,0,0,False,False,1,2359,55,0.78
+multi_turn,c006_ratio,ratio,1,lookup,What was Apple's net income in fiscal 2023?,96995.0,96995,True,False,True,False,1,0,0,False,False,2,2493,158,1.74
+multi_turn,c006_ratio,ratio,2,lookup,And its revenue that year?,383285.0,383285,True,False,True,False,1,0,0,False,False,2,3090,159,1.73
+multi_turn,c006_ratio,ratio,3,ratio,"So what was its net margin, in percent?",25.306,25.3,True,False,True,False,1,0,0,False,False,2,3554,118,1.57
+multi_turn,c007_unanswerable,unanswerable,1,lookup,What was Microsoft's revenue in fiscal 2024?,245122.0,245122,True,False,True,False,2,0,0,False,False,3,4831,248,3.25
+multi_turn,c007_unanswerable,unanswerable,2,not_available,What was it back in 2014?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,4313,305,2.42
+multi_turn,c007_unanswerable,unanswerable,3,lookup,OK. What was its revenue in fiscal 2023?,211915.0,211915,True,False,True,False,1,0,0,False,False,2,5048,161,1.56
+multi_turn,c008_year_hop,year_hop,1,lookup,What was Johnson Johnson's revenue in fiscal 2020?,82584.0,82584,True,False,True,False,2,0,0,False,False,3,4758,241,2.32
+multi_turn,c008_year_hop,year_hop,2,lookup,And the year before?,82059.0,82059,True,False,True,False,1,0,0,False,False,2,4298,164,1.52
+multi_turn,c008_year_hop,year_hop,3,growth,What was the percentage change between those two years?,0.64,0.64,True,False,True,False,1,0,0,False,False,2,4782,155,1.6
+multi_turn,c009_company_hop,company_hop,1,lookup,What was Microsoft's cash and cash equivalents in fiscal 2020?,14432.0,14432,True,False,True,False,3,0,0,False,False,4,7506,1255,7.15
+multi_turn,c009_company_hop,company_hop,2,lookup,How about Pfizer?,1786.0,1786,True,False,True,False,2,0,0,False,False,2,7851,318,1.71
+multi_turn,c009_company_hop,company_hop,3,compare,Which of the two was higher?,MSFT,MSFT,True,False,True,False,0,0,0,False,False,1,4463,323,1.63
+multi_turn,c010_ratio,ratio,1,lookup,What was Exxon Mobil's net income in fiscal 2019?,14340.0,14340,True,False,True,False,1,0,0,False,False,2,2501,171,1.74
+multi_turn,c010_ratio,ratio,2,lookup,And its revenue that year?,264938.0,264938,True,False,True,False,1,0,0,False,False,2,3102,162,1.66
+multi_turn,c010_ratio,ratio,3,ratio,"So what was its net margin, in percent?",5.413,5.41,True,False,True,False,1,0,0,False,False,2,3552,379,2.7
+multi_turn,c011_unanswerable,unanswerable,1,lookup,What was Apple's cash and cash equivalents in fiscal 2020?,36010.0,36010,True,False,True,False,3,1,0,True,False,4,6607,1071,6.84
+multi_turn,c011_unanswerable,unanswerable,2,not_available,What was it back in 2017?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,5912,213,1.86
+multi_turn,c011_unanswerable,unanswerable,3,lookup,OK. What was its cash and cash equivalents in fiscal 2019?,39771.0,39771,True,False,True,False,1,0,0,False,False,2,6607,313,2.0
+multi_turn,c012_year_hop,year_hop,1,lookup,What was Amazon Com's operating income in fiscal 2020?,22899.0,22899,True,False,True,False,2,0,0,False,False,3,4747,210,2.56
+multi_turn,c012_year_hop,year_hop,2,lookup,And the year before?,14541.0,14541,True,False,True,False,1,0,0,False,False,2,4197,345,3.09
+multi_turn,c012_year_hop,year_hop,3,growth,What was the percentage change between those two years?,57.479,57.5,True,False,True,False,1,0,0,False,False,2,5030,122,1.48
+multi_turn,c013_company_hop,company_hop,1,lookup,What was Exxon Mobil's total assets in fiscal 2024?,453475.0,453475,True,False,True,False,2,0,0,False,False,3,4845,264,2.56
+multi_turn,c013_company_hop,company_hop,2,lookup,How about Apple?,344085.0,344085,True,False,True,False,2,0,0,False,False,3,7257,868,5.38
+multi_turn,c013_company_hop,company_hop,3,compare,Which of the two was higher?,XOM,XOM,True,False,True,False,0,0,0,False,False,1,3315,208,1.25
+multi_turn,c014_ratio,ratio,1,lookup,What was Universal Electronics's net income in fiscal 2020?,38.572,38.572,True,False,True,False,2,0,0,False,False,3,4789,237,2.64
+multi_turn,c014_ratio,ratio,2,lookup,And its revenue that year?,614.68,614.68,True,False,True,False,1,0,0,False,False,2,4256,158,1.59
+multi_turn,c014_ratio,ratio,3,ratio,"So what was its net margin, in percent?",6.275,6.28,True,False,True,False,1,0,0,False,False,2,4720,124,1.7
+multi_turn,c015_unanswerable,unanswerable,1,lookup,What was Pfizer's total liabilities in fiscal 2021?,104013.0,104013,True,False,True,False,2,0,0,False,False,3,4870,276,2.83
+multi_turn,c015_unanswerable,unanswerable,2,not_available,What about its operating income?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,4251,256,2.04
+multi_turn,c015_unanswerable,unanswerable,3,lookup,OK. What was its total liabilities in fiscal 2020?,90756.0,90756,True,False,True,False,1,0,0,False,False,2,4983,165,1.54
+multi_turn,c016_year_hop,year_hop,1,lookup,What was Apple's total assets in fiscal 2023?,353514.0,353514,True,False,True,False,2,0,0,False,False,3,4476,862,5.22
+multi_turn,c016_year_hop,year_hop,2,lookup,And the year before?,346747.0,346747,True,False,True,False,0,0,0,False,False,1,2380,132,1.17
+multi_turn,c016_year_hop,year_hop,3,growth,What was the percentage change between those two years?,1.952,1.95,True,False,True,False,1,0,0,False,False,2,5148,166,1.71
+multi_turn,c017_company_hop,company_hop,1,lookup,What was Alphabet's revenue in fiscal 2020?,182527.0,182527,True,False,True,False,2,0,0,False,False,3,4693,189,2.56
+multi_turn,c017_company_hop,company_hop,2,lookup,How about Coca Cola?,33014.0,33014,True,False,True,False,1,0,0,False,False,2,4134,161,1.65
+multi_turn,c017_company_hop,company_hop,3,compare,Which of the two was higher?,GOOGL,GOOGL,True,False,True,False,0,0,0,False,False,1,2247,178,1.4
+multi_turn,c018_ratio,ratio,1,lookup,What was Amazon Com's net income in fiscal 2019?,11588.0,11588,True,False,True,False,2,0,0,False,False,3,4798,237,2.65
+multi_turn,c018_ratio,ratio,2,lookup,And its revenue that year?,280522.0,280522,True,False,True,False,1,0,0,False,False,2,4260,161,1.69
+multi_turn,c018_ratio,ratio,3,ratio,"So what was its net margin, in percent?",4.131,4.13,True,False,True,False,1,0,0,False,False,2,4728,119,1.47
+multi_turn,c019_unanswerable,unanswerable,1,lookup,What was Johnson Johnson's cash and cash equivalents in fiscal 2023?,21859.0,21859,True,False,True,False,2,0,0,False,False,3,4834,273,2.59
+multi_turn,c019_unanswerable,unanswerable,2,not_available,What about its operating income?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,1,0,True,False,3,7017,584,3.97
+multi_turn,c019_unanswerable,unanswerable,3,lookup,OK. What was its cash and cash equivalents in fiscal 2022?,12889.0,12889,True,False,True,False,1,0,0,False,False,2,6400,191,1.63
+multi_turn,c020_year_hop,year_hop,1,lookup,What was Exxon Mobil's total liabilities in fiscal 2022?,166594.0,166594,True,False,True,False,2,0,0,False,False,3,4711,210,2.31
+multi_turn,c020_year_hop,year_hop,2,lookup,And the year before?,163240.0,163240,True,False,True,False,1,0,0,False,False,2,4191,180,1.6
+multi_turn,c020_year_hop,year_hop,3,growth,What was the percentage change between those two years?,2.055,2.05,True,False,True,False,1,0,0,False,False,2,4688,128,1.42
+multi_turn,c021_company_hop,company_hop,1,lookup,What was Nvidia's total liabilities in fiscal 2024?,32274.0,32274,True,False,True,False,2,0,0,False,False,3,4762,222,2.47
+multi_turn,c021_company_hop,company_hop,2,lookup,How about Microsoft?,231203.0,231203,True,False,True,False,2,0,0,False,False,3,7154,774,4.97
+multi_turn,c021_company_hop,company_hop,3,compare,Which of the two was higher?,MSFT,MSFT,True,False,True,False,0,0,0,False,False,1,3225,180,1.23
+multi_turn,c022_ratio,ratio,1,lookup,What was Universal Electronics's net income in fiscal 2021?,5.301,5.301,True,False,True,False,2,0,0,False,False,3,4815,246,2.62
+multi_turn,c022_ratio,ratio,2,lookup,And its revenue that year?,601.602,601.602,True,False,True,False,1,0,0,False,False,2,4274,156,1.68
+multi_turn,c022_ratio,ratio,3,ratio,"So what was its net margin, in percent?",0.881,0.88,True,False,True,False,1,0,0,False,False,2,4734,144,1.64
+multi_turn,c023_unanswerable,unanswerable,1,lookup,What was Pfizer's net income in fiscal 2024?,8031.0,8031,True,False,True,False,2,0,0,False,False,3,4831,256,2.65
+multi_turn,c023_unanswerable,unanswerable,2,not_available,What was it back in 2015?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,4303,276,2.08
+multi_turn,c023_unanswerable,unanswerable,3,lookup,OK. What was its net income in fiscal 2023?,2119.0,2119,True,False,True,False,1,0,0,False,False,2,4953,159,1.49
+multi_turn,c024_year_hop,year_hop,1,lookup,What was Microsoft's operating income in fiscal 2024?,109433.0,109433,True,False,True,False,1,0,0,False,False,2,2503,162,1.97
+multi_turn,c024_year_hop,year_hop,2,lookup,And the year before?,88523.0,88523,True,False,True,False,1,0,0,False,False,2,3093,202,1.93
+multi_turn,c024_year_hop,year_hop,3,growth,What was the percentage change between those two years?,23.621,23.6,True,False,True,False,1,0,0,False,False,2,3640,124,1.54
+multi_turn,c025_company_hop,company_hop,1,lookup,What was Microsoft's revenue in fiscal 2024?,245122.0,245122,True,False,True,False,2,0,0,False,False,3,4877,273,2.7
+multi_turn,c025_company_hop,company_hop,2,lookup,How about Exxon Mobil?,349585.0,349585,True,False,True,False,1,0,0,False,False,2,4346,165,1.66
+multi_turn,c025_company_hop,company_hop,3,compare,Which of the two was higher?,XOM,XOM,True,False,True,False,0,0,0,False,False,1,2357,190,1.33
+multi_turn,c026_ratio,ratio,1,lookup,What was Microsoft's net income in fiscal 2020?,44281.0,44281,True,False,True,False,1,0,0,False,False,2,2497,164,1.66
+multi_turn,c026_ratio,ratio,2,lookup,And its revenue that year?,143015.0,143015,True,False,True,False,1,0,0,False,False,2,3152,212,1.92
+multi_turn,c026_ratio,ratio,3,ratio,"So what was its net margin, in percent?",30.962,31.0,True,False,True,False,1,0,0,False,False,2,3676,148,1.79
+multi_turn,c027_unanswerable,unanswerable,1,lookup,What was Exxon Mobil's revenue in fiscal 2023?,344582.0,344582,True,False,True,False,2,0,0,False,False,3,4698,190,2.54
+multi_turn,c027_unanswerable,unanswerable,2,not_available,What about its operating income?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,1,0,True,False,3,6442,400,3.42
+multi_turn,c027_unanswerable,unanswerable,3,lookup,OK. What was its revenue in fiscal 2022?,413680.0,413680,True,False,True,False,1,0,0,False,False,2,5184,163,1.53
+multi_turn,c028_year_hop,year_hop,1,lookup,What was Alphabet's cash and cash equivalents in fiscal 2021?,20945.0,20945,True,False,True,False,2,0,0,False,False,3,4725,223,2.57
+multi_turn,c028_year_hop,year_hop,2,lookup,And the year before?,26465.0,26465,True,False,True,False,1,0,0,False,False,2,4256,169,1.66
+multi_turn,c028_year_hop,year_hop,3,growth,What was the percentage change between those two years?,-20.858,-20.9,True,False,True,False,1,0,0,False,False,2,4746,130,1.54
+multi_turn,c029_company_hop,company_hop,1,lookup,What was Alphabet's R&D expense in fiscal 2023?,45427.0,45427,True,False,True,False,2,0,0,False,False,3,4754,214,2.89
+multi_turn,c029_company_hop,company_hop,2,lookup,How about Nvidia?,8675.0,8675,True,False,True,False,1,0,0,False,False,2,4231,166,1.53
+multi_turn,c029_company_hop,company_hop,3,compare,Which of the two was higher?,GOOGL,GOOGL,True,False,True,False,0,0,0,False,False,1,2306,135,1.11
+multi_turn,c030_ratio,ratio,1,lookup,What was Coca Cola's net income in fiscal 2021?,9771.0,9771,True,False,True,False,2,0,0,False,False,3,4844,273,2.77
+multi_turn,c030_ratio,ratio,2,lookup,And its revenue that year?,38655.0,38655,True,False,True,False,1,0,0,False,False,2,4304,146,1.59
+multi_turn,c030_ratio,ratio,3,ratio,"So what was its net margin, in percent?",25.277,25.28,True,False,True,False,1,0,0,False,False,2,4722,122,1.57
+multi_turn,c031_unanswerable,unanswerable,1,lookup,What was Amazon Com's net income in fiscal 2022?,-2722.0,-2722,True,False,True,False,2,0,0,False,False,3,4699,417,3.32
+multi_turn,c031_unanswerable,unanswerable,2,not_available,What was it back in 2016?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,4532,206,1.83
+multi_turn,c031_unanswerable,unanswerable,3,lookup,OK. What was its net income in fiscal 2021?,33364.0,33364,True,False,True,False,1,0,0,False,False,2,5150,177,1.72
+multi_turn,c032_year_hop,year_hop,1,lookup,What was Microsoft's net income in fiscal 2021?,61271.0,61271,True,False,True,False,2,1,0,True,False,3,4019,275,2.53
+multi_turn,c032_year_hop,year_hop,2,lookup,And the year before?,44281.0,44281,True,False,True,False,1,0,0,False,False,2,3473,437,2.95
+multi_turn,c032_year_hop,year_hop,3,growth,What was the percentage change between those two years?,38.369,38.4,True,False,True,False,1,0,0,False,False,2,4488,122,1.69
+multi_turn,c033_company_hop,company_hop,1,lookup,What was Pfizer's revenue in fiscal 2021?,81288.0,81288,True,False,True,False,2,0,0,False,False,3,4865,275,2.92
+multi_turn,c033_company_hop,company_hop,2,lookup,How about Johnson Johnson?,78740.0,78740,True,False,True,False,1,0,0,False,False,2,4330,165,1.58
+multi_turn,c033_company_hop,company_hop,3,compare,Which of the two was higher?,PFE,PFE,True,False,True,False,0,0,0,False,False,1,2359,164,1.21
+multi_turn,c034_ratio,ratio,1,lookup,What was Johnson Johnson's net income in fiscal 2020?,14714.0,14714,True,False,True,False,2,0,0,False,False,3,4806,243,2.47
+multi_turn,c034_ratio,ratio,2,lookup,And its revenue that year?,82584.0,82584,True,False,True,False,1,0,0,False,False,2,4276,155,1.49
+multi_turn,c034_ratio,ratio,3,ratio,"So what was its net margin, in percent?",17.817,17.8,True,False,True,False,1,0,0,False,False,2,4732,124,1.55
+multi_turn,c035_unanswerable,unanswerable,1,lookup,What was Bank Of's revenue in fiscal 2020?,85528.0,85528,True,False,True,False,2,0,0,False,False,3,4837,300,2.82
+multi_turn,c035_unanswerable,unanswerable,2,not_available,What about its R&D expense?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,4293,222,1.82
+multi_turn,c035_unanswerable,unanswerable,3,lookup,OK. What was its revenue in fiscal 2019?,91244.0,91244,True,False,True,False,1,0,0,False,False,2,4946,150,1.45
+multi_turn,c036_year_hop,year_hop,1,lookup,What was Microsoft's revenue in fiscal 2022?,198270.0,198270,True,False,True,False,1,0,0,False,False,2,2514,206,1.73
+multi_turn,c036_year_hop,year_hop,2,lookup,And the year before?,168088.0,168088,True,False,True,False,1,0,0,False,False,2,3216,205,1.74
+multi_turn,c036_year_hop,year_hop,3,growth,What was the percentage change between those two years?,17.956,17.96,True,False,True,False,1,0,0,False,False,2,3782,291,2.22
+multi_turn,c037_company_hop,company_hop,1,lookup,What was Coca Cola's cash and cash equivalents in fiscal 2023?,9366.0,9366,True,False,True,False,2,0,0,False,False,3,4862,286,2.75
+multi_turn,c037_company_hop,company_hop,2,lookup,How about Nvidia?,7280.0,7280,True,False,True,False,1,0,0,False,False,2,4382,188,1.79
+multi_turn,c037_company_hop,company_hop,3,compare,Which of the two was higher?,KO,KO,True,False,True,False,0,0,0,False,False,1,2406,160,1.28
+multi_turn,c038_ratio,ratio,1,lookup,What was Johnson Johnson's net income in fiscal 2020?,14714.0,14714,True,False,True,False,2,0,0,False,False,3,4790,248,2.75
+multi_turn,c038_ratio,ratio,2,lookup,And its revenue that year?,82584.0,82584,True,False,True,False,1,0,0,False,False,2,4286,193,1.64
+multi_turn,c038_ratio,ratio,3,ratio,"So what was its net margin, in percent?",17.817,17.8,True,False,True,False,1,0,0,False,False,2,4818,124,1.55
+multi_turn,c039_unanswerable,unanswerable,1,lookup,What was Microsoft's diluted EPS in fiscal 2022?,9.65,9.65,True,False,True,False,2,1,0,True,False,3,4013,257,2.78
+multi_turn,c039_unanswerable,unanswerable,2,not_available,What was it back in 2014?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,3351,259,2.1
+multi_turn,c039_unanswerable,unanswerable,3,lookup,OK. What was its diluted EPS in fiscal 2021?,8.05,8.05,True,False,True,False,1,0,0,False,False,2,4071,150,1.61
+standalone,c000_year_hop,year_hop,1,lookup,What was Walmart's revenue in fiscal 2021?,572754.0,572754,True,False,True,False,2,0,0,False,False,3,4932,309,2.71
+standalone,c000_year_hop,year_hop,2,lookup,What was Walmart's revenue in fiscal 2020?,559151.0,559151,True,False,True,False,2,0,0,False,False,3,4734,209,2.96
+standalone,c000_year_hop,year_hop,3,growth,What was the percentage change in Walmart's revenue from fiscal 2020 to fiscal 2021?,2.433,2.43,True,False,True,False,4,0,0,False,False,4,7248,351,3.74
+standalone,c001_company_hop,company_hop,1,lookup,What was Jpmorgan Chase's net income in fiscal 2022?,37700.0,37700,True,False,True,False,2,0,0,False,False,3,4787,350,3.04
+standalone,c001_company_hop,company_hop,2,lookup,What was Apple's net income in fiscal 2022?,99803.0,99803,True,False,True,False,1,0,0,False,False,2,2493,158,1.61
+standalone,c001_company_hop,company_hop,3,compare,Which was higher in fiscal 2022: Jpmorgan Chase's or Apple's net income?,AAPL,AAPL,True,False,True,False,3,0,0,False,False,3,5106,534,3.78
+standalone,c002_ratio,ratio,1,lookup,What was Microsoft's net income in fiscal 2022?,72738.0,72738,True,False,True,False,2,1,0,True,False,3,4022,433,3.66
+standalone,c002_ratio,ratio,2,lookup,What was Microsoft's revenue in fiscal 2022?,198270.0,198270,True,False,True,False,1,0,0,False,False,2,2515,169,1.84
+standalone,c002_ratio,ratio,3,ratio,"What was Microsoft's net margin (net income / revenue) in fiscal 2022, in percent?",36.686,36.7,True,False,True,False,3,0,0,False,False,3,4676,528,3.92
+standalone,c003_unanswerable,unanswerable,1,lookup,What was Universal Electronics's total assets in fiscal 2022?,504.163,504.163,True,False,True,False,2,0,0,False,False,3,4756,223,2.23
+standalone,c003_unanswerable,unanswerable,2,not_available,What was Universal Electronics's total assets in fiscal 2017?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,3,1,0,True,False,4,6932,451,4.44
+standalone,c003_unanswerable,unanswerable,3,lookup,What was Universal Electronics's total assets in fiscal 2021?,510.348,510.348,True,False,True,False,2,0,0,False,False,3,4784,240,2.77
+standalone,c004_year_hop,year_hop,1,lookup,What was Walmart's cash and cash equivalents in fiscal 2023?,9867.0,9867,True,False,True,False,2,0,0,False,False,3,4718,206,2.53
+standalone,c004_year_hop,year_hop,2,lookup,What was Walmart's cash and cash equivalents in fiscal 2022?,8625.0,8625,True,False,True,False,2,0,0,False,False,3,4718,216,2.76
+standalone,c004_year_hop,year_hop,3,growth,What was the percentage change in Walmart's cash and cash equivalents from fiscal 2022 to fiscal 2023?,14.4,14.4,True,False,True,False,4,0,0,False,False,4,7327,358,3.95
+standalone,c005_company_hop,company_hop,1,lookup,What was Pfizer's revenue in fiscal 2019?,40905.0,40905,True,False,True,False,2,0,0,False,False,3,4771,218,2.27
+standalone,c005_company_hop,company_hop,2,lookup,What was Amazon Com's revenue in fiscal 2019?,280522.0,280522,True,False,True,False,2,0,0,False,False,3,4788,230,2.47
+standalone,c005_company_hop,company_hop,3,compare,Which was higher in fiscal 2019: Pfizer's or Amazon Com's revenue?,AMZN,AMZN,True,False,True,False,3,0,0,False,False,3,5088,632,3.96
+standalone,c006_ratio,ratio,1,lookup,What was Apple's net income in fiscal 2023?,96995.0,96995,True,False,True,False,1,0,0,False,False,2,2493,158,1.72
+standalone,c006_ratio,ratio,2,lookup,What was Apple's revenue in fiscal 2023?,383285.0,383285,True,False,True,False,1,0,0,False,False,2,2510,159,1.5
+standalone,c006_ratio,ratio,3,ratio,"What was Apple's net margin (net income / revenue) in fiscal 2023, in percent?",25.306,25.3,True,False,True,False,4,0,0,False,False,3,5639,347,3.14
+standalone,c007_unanswerable,unanswerable,1,lookup,What was Microsoft's revenue in fiscal 2024?,245122.0,245122,True,False,True,False,2,0,0,False,False,3,4711,186,2.52
+standalone,c007_unanswerable,unanswerable,2,not_available,What was Microsoft's revenue in fiscal 2014?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,2418,301,2.04
+standalone,c007_unanswerable,unanswerable,3,lookup,What was Microsoft's revenue in fiscal 2023?,211915.0,211915,True,False,True,False,2,0,0,False,False,3,4821,243,2.4
+standalone,c008_year_hop,year_hop,1,lookup,What was Johnson Johnson's revenue in fiscal 2020?,82584.0,82584,True,False,True,False,2,0,0,False,False,3,4758,214,2.24
+standalone,c008_year_hop,year_hop,2,lookup,What was Johnson Johnson's revenue in fiscal 2019?,82059.0,82059,True,False,True,False,2,0,0,False,False,3,4760,218,2.61
+standalone,c008_year_hop,year_hop,3,growth,What was the percentage change in Johnson Johnson's revenue from fiscal 2019 to fiscal 2020?,0.64,0.64,True,False,True,False,4,0,0,False,False,4,7439,388,3.39
+standalone,c009_company_hop,company_hop,1,lookup,What was Microsoft's cash and cash equivalents in fiscal 2020?,14432.0,14432,True,False,True,False,3,0,0,False,False,4,7494,869,5.75
+standalone,c009_company_hop,company_hop,2,lookup,What was Pfizer's cash and cash equivalents in fiscal 2020?,1786.0,1786,True,False,True,False,2,0,0,False,False,3,4721,221,2.34
+standalone,c009_company_hop,company_hop,3,compare,Which was higher in fiscal 2020: Microsoft's or Pfizer's cash and cash equivalents?,MSFT,MSFT,True,False,True,False,4,0,0,False,False,4,8159,1390,7.86
+standalone,c010_ratio,ratio,1,lookup,What was Exxon Mobil's net income in fiscal 2019?,14340.0,14340,True,False,True,False,2,0,0,False,False,3,4876,289,2.73
+standalone,c010_ratio,ratio,2,lookup,What was Exxon Mobil's revenue in fiscal 2019?,264938.0,264938,True,False,True,False,2,0,0,False,False,3,4698,189,2.23
+standalone,c010_ratio,ratio,3,ratio,"What was Exxon Mobil's net margin (net income / revenue) in fiscal 2019, in percent?",5.413,5.41,True,False,True,False,4,0,0,False,False,4,7474,456,3.8
+standalone,c011_unanswerable,unanswerable,1,lookup,What was Apple's cash and cash equivalents in fiscal 2020?,36010.0,36010,True,False,True,False,3,1,0,True,False,4,6595,1163,6.82
+standalone,c011_unanswerable,unanswerable,2,not_available,What was Apple's cash and cash equivalents in fiscal 2017?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,2,0,True,False,3,3992,396,3.21
+standalone,c011_unanswerable,unanswerable,3,lookup,What was Apple's cash and cash equivalents in fiscal 2019?,39771.0,39771,True,False,True,False,3,1,0,True,False,4,6670,1377,8.11
+standalone,c012_year_hop,year_hop,1,lookup,What was Amazon Com's operating income in fiscal 2020?,22899.0,22899,True,False,True,False,2,0,0,False,False,3,4703,190,2.62
+standalone,c012_year_hop,year_hop,2,lookup,What was Amazon Com's operating income in fiscal 2019?,14541.0,14541,True,False,True,False,2,0,0,False,False,3,4743,211,3.54
+standalone,c012_year_hop,year_hop,3,growth,What was the percentage change in Amazon Com's operating income from fiscal 2019 to fiscal 2020?,57.479,57.5,True,False,True,False,4,0,0,False,False,4,7300,359,3.72
+standalone,c013_company_hop,company_hop,1,lookup,What was Exxon Mobil's total assets in fiscal 2024?,453475.0,453475,True,False,True,False,1,0,0,False,False,2,2499,164,1.79
+standalone,c013_company_hop,company_hop,2,lookup,What was Apple's total assets in fiscal 2024?,344085.0,344085,True,False,True,False,2,0,0,False,False,3,4421,959,6.51
+standalone,c013_company_hop,company_hop,3,compare,Which was higher in fiscal 2024: Exxon Mobil's or Apple's total assets?,XOM,XOM,True,False,True,False,4,0,0,False,False,4,7934,1020,6.41
+standalone,c014_ratio,ratio,1,lookup,What was Universal Electronics's net income in fiscal 2020?,38.572,38.572,True,False,True,False,2,0,0,False,False,3,4751,214,2.44
+standalone,c014_ratio,ratio,2,lookup,What was Universal Electronics's revenue in fiscal 2020?,614.68,614.68,True,False,True,False,2,0,0,False,False,3,4801,231,2.42
+standalone,c014_ratio,ratio,3,ratio,"What was Universal Electronics's net margin (net income / revenue) in fiscal 2020, in percent?",6.275,6.28,True,False,True,False,4,0,0,False,False,4,7376,419,3.65
+standalone,c015_unanswerable,unanswerable,1,lookup,What was Pfizer's total liabilities in fiscal 2021?,104013.0,104013,True,False,True,False,1,0,0,False,False,2,2503,167,1.66
+standalone,c015_unanswerable,unanswerable,2,not_available,What was Pfizer's operating income in fiscal 2021?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,3,1,0,True,False,4,6959,494,4.34
+standalone,c015_unanswerable,unanswerable,3,lookup,What was Pfizer's total liabilities in fiscal 2020?,90756.0,90756,True,False,True,False,1,0,0,False,False,2,2503,177,1.48
+standalone,c016_year_hop,year_hop,1,lookup,What was Apple's total assets in fiscal 2023?,353514.0,353514,True,False,True,False,2,0,0,False,False,3,4496,945,5.9
+standalone,c016_year_hop,year_hop,2,lookup,What was Apple's total assets in fiscal 2022?,346747.0,346747,True,False,True,False,2,0,0,False,False,3,4485,745,4.95
+standalone,c016_year_hop,year_hop,3,growth,What was the percentage change in Apple's total assets from fiscal 2022 to fiscal 2023?,1.952,1.95,True,False,True,False,4,0,0,False,False,4,7656,890,5.75
+standalone,c017_company_hop,company_hop,1,lookup,What was Alphabet's revenue in fiscal 2020?,182527.0,182527,True,False,True,False,2,0,0,False,False,3,4963,324,3.5
+standalone,c017_company_hop,company_hop,2,lookup,What was Coca Cola's revenue in fiscal 2020?,33014.0,33014,True,False,True,False,2,0,0,False,False,3,4900,296,2.48
+standalone,c017_company_hop,company_hop,3,compare,Which was higher in fiscal 2020: Alphabet's or Coca Cola's revenue?,GOOGL,GOOGL,True,False,True,False,3,0,0,False,False,3,5114,404,3.15
+standalone,c018_ratio,ratio,1,lookup,What was Amazon Com's net income in fiscal 2019?,11588.0,11588,True,False,True,False,2,0,0,False,False,3,4738,222,2.66
+standalone,c018_ratio,ratio,2,lookup,What was Amazon Com's revenue in fiscal 2019?,280522.0,280522,True,False,True,False,2,0,0,False,False,3,4714,189,2.48
+standalone,c018_ratio,ratio,3,ratio,"What was Amazon Com's net margin (net income / revenue) in fiscal 2019, in percent?",4.131,4.13,True,False,True,False,4,0,0,False,False,4,7364,404,3.63
+standalone,c019_unanswerable,unanswerable,1,lookup,What was Johnson Johnson's cash and cash equivalents in fiscal 2023?,21859.0,21859,True,False,True,False,2,0,0,False,False,3,4888,272,2.6
+standalone,c019_unanswerable,unanswerable,2,not_available,What was Johnson Johnson's operating income in fiscal 2023?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,3,1,0,True,False,4,6890,492,4.1
+standalone,c019_unanswerable,unanswerable,3,lookup,What was Johnson Johnson's cash and cash equivalents in fiscal 2022?,12889.0,12889,True,False,True,False,2,0,0,False,False,3,4772,244,2.52
+standalone,c020_year_hop,year_hop,1,lookup,What was Exxon Mobil's total liabilities in fiscal 2022?,166594.0,166594,True,False,True,False,2,0,0,False,False,3,4711,208,2.55
+standalone,c020_year_hop,year_hop,2,lookup,What was Exxon Mobil's total liabilities in fiscal 2021?,163240.0,163240,True,False,True,False,2,0,0,False,False,3,4711,207,2.22
+standalone,c020_year_hop,year_hop,3,growth,What was the percentage change in Exxon Mobil's total liabilities from fiscal 2021 to fiscal 2022?,2.055,2.05,True,False,True,False,4,0,0,False,False,4,7534,460,3.65
+standalone,c021_company_hop,company_hop,1,lookup,What was Nvidia's total liabilities in fiscal 2024?,32274.0,32274,True,False,True,False,2,0,0,False,False,3,4892,289,2.86
+standalone,c021_company_hop,company_hop,2,lookup,What was Microsoft's total liabilities in fiscal 2024?,231203.0,231203,True,False,True,False,2,0,0,False,False,3,4664,872,5.28
+standalone,c021_company_hop,company_hop,3,compare,Which was higher in fiscal 2024: Nvidia's or Microsoft's total liabilities?,MSFT,MSFT,True,False,True,False,5,0,0,False,False,5,11745,1235,8.11
+standalone,c022_ratio,ratio,1,lookup,What was Universal Electronics's net income in fiscal 2021?,5.301,5.301,True,False,True,False,2,0,0,False,False,3,4753,218,2.37
+standalone,c022_ratio,ratio,2,lookup,What was Universal Electronics's revenue in fiscal 2021?,601.602,601.602,True,False,True,False,2,0,0,False,False,3,4771,207,2.17
+standalone,c022_ratio,ratio,3,ratio,"What was Universal Electronics's net margin (net income / revenue) in fiscal 2021, in percent?",0.881,0.88,True,False,True,False,4,0,0,False,False,4,7376,459,3.95
+standalone,c023_unanswerable,unanswerable,1,lookup,What was Pfizer's net income in fiscal 2024?,8031.0,8031,True,False,True,False,2,0,0,False,False,3,4799,239,2.52
+standalone,c023_unanswerable,unanswerable,2,not_available,What was Pfizer's net income in fiscal 2015?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,1,0,True,False,3,4772,374,3.12
+standalone,c023_unanswerable,unanswerable,3,lookup,What was Pfizer's net income in fiscal 2023?,2119.0,2119,True,False,True,False,2,0,0,False,False,3,4881,281,2.83
+standalone,c024_year_hop,year_hop,1,lookup,What was Microsoft's operating income in fiscal 2024?,109433.0,109433,True,False,True,False,1,0,0,False,False,2,2503,162,1.78
+standalone,c024_year_hop,year_hop,2,lookup,What was Microsoft's operating income in fiscal 2023?,88523.0,88523,True,False,True,False,2,1,0,True,False,3,4034,274,2.46
+standalone,c024_year_hop,year_hop,3,growth,What was the percentage change in Microsoft's operating income from fiscal 2023 to fiscal 2024?,23.621,23.6,True,False,True,False,3,0,0,False,False,3,4554,333,2.75
+standalone,c025_company_hop,company_hop,1,lookup,What was Microsoft's revenue in fiscal 2024?,245122.0,245122,True,False,True,False,2,0,0,False,False,3,4797,231,2.66
+standalone,c025_company_hop,company_hop,2,lookup,What was Exxon Mobil's revenue in fiscal 2024?,349585.0,349585,True,False,True,False,2,0,0,False,False,3,4786,234,2.38
+standalone,c025_company_hop,company_hop,3,compare,Which was higher in fiscal 2024: Microsoft's or Exxon Mobil's revenue?,XOM,XOM,True,False,True,False,3,0,0,False,False,3,5062,434,3.28
+standalone,c026_ratio,ratio,1,lookup,What was Microsoft's net income in fiscal 2020?,44281.0,44281,True,False,True,False,1,0,0,False,False,2,2497,164,1.56
+standalone,c026_ratio,ratio,2,lookup,What was Microsoft's revenue in fiscal 2020?,143015.0,143015,True,False,True,False,1,0,0,False,False,2,2514,160,2.15
+standalone,c026_ratio,ratio,3,ratio,"What was Microsoft's net margin (net income / revenue) in fiscal 2020, in percent?",30.962,31.0,True,False,True,False,4,0,0,False,False,4,7510,455,3.93
+standalone,c027_unanswerable,unanswerable,1,lookup,What was Exxon Mobil's revenue in fiscal 2023?,344582.0,344582,True,False,True,False,2,0,0,False,False,3,4698,190,2.24
+standalone,c027_unanswerable,unanswerable,2,not_available,What was Exxon Mobil's operating income in fiscal 2023?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,4,1,0,True,False,5,9486,584,5.0
+standalone,c027_unanswerable,unanswerable,3,lookup,What was Exxon Mobil's revenue in fiscal 2022?,413680.0,413680,True,False,True,False,2,0,0,False,False,3,4698,190,2.57
+standalone,c028_year_hop,year_hop,1,lookup,What was Alphabet's cash and cash equivalents in fiscal 2021?,20945.0,20945,True,False,True,False,2,0,0,False,False,3,4725,197,2.56
+standalone,c028_year_hop,year_hop,2,lookup,What was Alphabet's cash and cash equivalents in fiscal 2020?,26465.0,26465,True,False,True,False,2,0,0,False,False,3,4725,193,2.4
+standalone,c028_year_hop,year_hop,3,growth,What was the percentage change in Alphabet's cash and cash equivalents from fiscal 2020 to fiscal 2021?,-20.858,-20.86,True,False,True,False,4,0,0,False,False,4,7693,526,4.37
+standalone,c029_company_hop,company_hop,1,lookup,What was Alphabet's R&D expense in fiscal 2023?,45427.0,45427,True,False,True,False,2,0,0,False,False,3,4754,213,2.58
+standalone,c029_company_hop,company_hop,2,lookup,What was Nvidia's R&D expense in fiscal 2023?,8675.0,8675,True,False,True,False,2,0,0,False,False,3,4712,191,2.13
+standalone,c029_company_hop,company_hop,3,compare,Which was higher in fiscal 2023: Alphabet's or Nvidia's R&D expense?,GOOGL,GOOGL,True,False,True,False,3,0,0,False,False,3,5027,381,3.05
+standalone,c030_ratio,ratio,1,lookup,What was Coca Cola's net income in fiscal 2021?,9771.0,9771,True,False,True,False,2,0,0,False,False,3,4834,260,2.64
+standalone,c030_ratio,ratio,2,lookup,What was Coca Cola's revenue in fiscal 2021?,38655.0,38655,True,False,True,False,2,0,0,False,False,3,4730,212,2.37
+standalone,c030_ratio,ratio,3,ratio,"What was Coca Cola's net margin (net income / revenue) in fiscal 2021, in percent?",25.277,25.28,True,False,True,False,4,0,0,False,False,4,7440,428,3.65
+standalone,c031_unanswerable,unanswerable,1,lookup,What was Amazon Com's net income in fiscal 2022?,-2722.0,-2722,True,False,True,False,2,0,0,False,False,3,4699,367,3.13
+standalone,c031_unanswerable,unanswerable,2,not_available,What was Amazon Com's net income in fiscal 2016?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,3,1,0,True,False,4,7038,560,5.16
+standalone,c031_unanswerable,unanswerable,3,lookup,What was Amazon Com's net income in fiscal 2021?,33364.0,33364,True,False,True,False,2,0,0,False,False,3,4699,402,3.31
+standalone,c032_year_hop,year_hop,1,lookup,What was Microsoft's net income in fiscal 2021?,61271.0,61271,True,False,True,False,1,0,0,False,False,2,2497,171,1.75
+standalone,c032_year_hop,year_hop,2,lookup,What was Microsoft's net income in fiscal 2020?,44281.0,44281,True,False,True,False,1,0,0,False,False,2,2497,151,1.63
+standalone,c032_year_hop,year_hop,3,growth,What was the percentage change in Microsoft's net income from fiscal 2020 to fiscal 2021?,38.369,38.4,True,False,True,False,5,2,0,True,False,4,7214,921,5.36
+standalone,c033_company_hop,company_hop,1,lookup,What was Pfizer's revenue in fiscal 2021?,81288.0,81288,True,False,True,False,2,0,0,False,False,3,4771,228,2.41
+standalone,c033_company_hop,company_hop,2,lookup,What was Johnson Johnson's revenue in fiscal 2021?,78740.0,78740,True,False,True,False,2,0,0,False,False,3,4758,245,2.39
+standalone,c033_company_hop,company_hop,3,compare,Which was higher in fiscal 2021: Pfizer's or Johnson Johnson's revenue?,PFE,PFE,True,False,True,False,4,0,0,False,False,4,8231,1386,8.82
+standalone,c034_ratio,ratio,1,lookup,What was Johnson Johnson's net income in fiscal 2020?,14714.0,14714,True,False,True,False,2,0,0,False,False,3,4740,212,2.57
+standalone,c034_ratio,ratio,2,lookup,What was Johnson Johnson's revenue in fiscal 2020?,82584.0,82584,True,False,True,False,2,0,0,False,False,3,4810,266,2.8
+standalone,c034_ratio,ratio,3,ratio,"What was Johnson Johnson's net margin (net income / revenue) in fiscal 2020, in percent?",17.817,17.82,True,False,True,False,4,0,0,False,False,4,7504,453,3.7
+standalone,c035_unanswerable,unanswerable,1,lookup,What was Bank Of's revenue in fiscal 2020?,85528.0,85528,True,False,True,False,2,0,0,False,False,3,4767,243,2.51
+standalone,c035_unanswerable,unanswerable,2,not_available,What was Bank Of's R&D expense in fiscal 2020?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,1,0,True,False,3,4731,407,4.31
+standalone,c035_unanswerable,unanswerable,3,lookup,What was Bank Of's revenue in fiscal 2019?,91244.0,91244,True,False,True,False,2,0,0,False,False,3,4755,258,2.55
+standalone,c036_year_hop,year_hop,1,lookup,What was Microsoft's revenue in fiscal 2022?,198270.0,198270,True,False,True,False,1,0,0,False,False,2,2515,169,1.64
+standalone,c036_year_hop,year_hop,2,lookup,What was Microsoft's revenue in fiscal 2021?,168088.0,168088,True,False,True,False,1,0,0,False,False,2,2514,161,1.51
+standalone,c036_year_hop,year_hop,3,growth,What was the percentage change in Microsoft's revenue from fiscal 2021 to fiscal 2022?,17.956,17.96,True,False,True,False,4,0,0,False,False,4,7529,467,4.35
+standalone,c037_company_hop,company_hop,1,lookup,What was Coca Cola's cash and cash equivalents in fiscal 2023?,9366.0,9366,True,False,True,False,2,0,0,False,False,3,4822,262,2.62
+standalone,c037_company_hop,company_hop,2,lookup,What was Nvidia's cash and cash equivalents in fiscal 2023?,7280.0,7280,True,False,True,False,2,0,0,False,False,3,4793,254,2.5
+standalone,c037_company_hop,company_hop,3,compare,Which was higher in fiscal 2023: Coca Cola's or Nvidia's cash and cash equivalents?,KO,KO,True,False,True,False,3,0,0,False,False,3,5086,502,4.03
+standalone,c038_ratio,ratio,1,lookup,What was Johnson Johnson's net income in fiscal 2020?,14714.0,14714,True,False,True,False,2,0,0,False,False,3,4740,212,2.62
+standalone,c038_ratio,ratio,2,lookup,What was Johnson Johnson's revenue in fiscal 2020?,82584.0,82584,True,False,True,False,2,0,0,False,False,3,4834,249,2.55
+standalone,c038_ratio,ratio,3,ratio,"What was Johnson Johnson's net margin (net income / revenue) in fiscal 2020, in percent?",17.817,17.8,True,False,True,False,4,0,0,False,False,4,7552,551,4.31
+standalone,c039_unanswerable,unanswerable,1,lookup,What was Microsoft's diluted EPS in fiscal 2022?,9.65,9.65,True,False,True,False,2,1,0,True,False,3,4013,257,2.44
+standalone,c039_unanswerable,unanswerable,2,not_available,What was Microsoft's diluted EPS in fiscal 2014?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,2,0,True,False,3,3941,420,3.53
+standalone,c039_unanswerable,unanswerable,3,lookup,What was Microsoft's diluted EPS in fiscal 2021?,8.05,8.05,True,False,True,False,2,1,0,True,False,3,4013,257,3.13
+bare_errors,c000_year_hop,year_hop,1,lookup,What was Walmart's revenue in fiscal 2021?,572754.0,572754,True,False,True,False,2,0,0,False,False,3,4686,186,2.1
+bare_errors,c000_year_hop,year_hop,2,lookup,And the year before?,559151.0,559151,True,False,True,False,1,0,0,False,False,2,4116,159,1.58
+bare_errors,c000_year_hop,year_hop,3,growth,What was the percentage change between those two years?,2.433,2.43,True,False,True,False,1,0,0,False,False,2,4570,122,1.5
+bare_errors,c001_company_hop,company_hop,1,lookup,What was Jpmorgan Chase's net income in fiscal 2022?,37700.0,37700,True,False,True,False,2,0,0,False,False,3,4879,516,4.02
+bare_errors,c001_company_hop,company_hop,2,lookup,How about Apple?,99803.0,99803,True,False,True,False,1,0,0,False,False,2,4811,178,1.54
+bare_errors,c001_company_hop,company_hop,3,compare,Which of the two was higher?,AAPL,AAPL,True,False,True,False,0,0,0,False,False,1,2605,71,0.85
+bare_errors,c002_ratio,ratio,1,lookup,What was Microsoft's net income in fiscal 2022?,72738.0,72738,True,False,True,False,3,1,0,True,False,4,6280,474,4.15
+bare_errors,c002_ratio,ratio,2,lookup,And its revenue that year?,198270.0,198270,True,False,True,False,1,0,0,False,False,2,4778,151,1.52
+bare_errors,c002_ratio,ratio,3,ratio,"So what was its net margin, in percent?",36.686,36.7,True,False,True,False,1,0,0,False,False,2,5226,120,1.3
+bare_errors,c003_unanswerable,unanswerable,1,lookup,What was Universal Electronics's total assets in fiscal 2022?,504.163,504.163,True,False,True,False,2,0,0,False,False,3,4832,263,2.49
+bare_errors,c003_unanswerable,unanswerable,2,not_available,What was it back in 2017?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,1,0,True,False,3,6909,416,3.15
+bare_errors,c003_unanswerable,unanswerable,3,lookup,OK. What was its total assets in fiscal 2021?,510.348,510.348,True,False,True,False,0,0,0,False,False,1,2729,152,1.43
+bare_errors,c004_year_hop,year_hop,1,lookup,What was Walmart's cash and cash equivalents in fiscal 2023?,9867.0,9867,True,False,True,False,2,0,0,False,False,3,4718,207,2.5
+bare_errors,c004_year_hop,year_hop,2,lookup,And the year before?,8625.0,8625,True,False,True,False,1,0,0,False,False,2,4214,179,1.57
+bare_errors,c004_year_hop,year_hop,3,growth,What was the percentage change between those two years?,14.4,14.4,True,False,True,False,1,0,0,False,False,2,4723,130,1.51
+bare_errors,c005_company_hop,company_hop,1,lookup,What was Pfizer's revenue in fiscal 2019?,40905.0,40905,True,False,True,False,2,0,0,False,False,3,4771,220,2.64
+bare_errors,c005_company_hop,company_hop,2,lookup,How about Amazon Com?,280522.0,280522,True,False,True,False,1,0,0,False,False,2,4256,162,1.61
+bare_errors,c005_company_hop,company_hop,3,compare,Which of the two was higher?,AMZN,AMZN,True,False,True,False,0,0,0,False,False,1,2319,153,1.2
+bare_errors,c006_ratio,ratio,1,lookup,What was Apple's net income in fiscal 2023?,96995.0,96995,True,False,True,False,1,0,0,False,False,2,2493,158,1.68
+bare_errors,c006_ratio,ratio,2,lookup,And its revenue that year?,383285.0,383285,True,False,True,False,1,0,0,False,False,2,3090,159,1.58
+bare_errors,c006_ratio,ratio,3,ratio,"So what was its net margin, in percent?",25.306,25.3,True,False,True,False,1,0,0,False,False,2,3554,118,1.52
+bare_errors,c007_unanswerable,unanswerable,1,lookup,What was Microsoft's revenue in fiscal 2024?,245122.0,245122,True,False,True,False,2,0,0,False,False,3,4711,188,2.3
+bare_errors,c007_unanswerable,unanswerable,2,not_available,What was it back in 2014?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,1,0,True,False,3,6787,510,3.77
+bare_errors,c007_unanswerable,unanswerable,3,lookup,OK. What was its revenue in fiscal 2023?,211915.0,211915,True,False,True,False,0,0,0,False,False,1,2710,146,1.09
+bare_errors,c008_year_hop,year_hop,1,lookup,What was Johnson Johnson's revenue in fiscal 2020?,82584.0,82584,True,False,True,False,2,0,0,False,False,3,4758,209,2.49
+bare_errors,c008_year_hop,year_hop,2,lookup,And the year before?,82059.0,82059,True,False,True,False,1,0,0,False,False,2,4234,163,1.58
+bare_errors,c008_year_hop,year_hop,3,growth,What was the percentage change between those two years?,0.64,0.64,True,False,True,False,1,0,0,False,False,2,4716,122,1.59
+bare_errors,c009_company_hop,company_hop,1,lookup,What was Microsoft's cash and cash equivalents in fiscal 2020?,14432.0,14432,True,False,True,False,3,0,0,False,False,4,7481,973,6.19
+bare_errors,c009_company_hop,company_hop,2,lookup,How about Pfizer?,1786.0,1786,True,False,True,False,1,0,0,False,False,2,6532,557,3.93
+bare_errors,c009_company_hop,company_hop,3,compare,Which of the two was higher?,MSFT,MSFT,True,False,True,False,0,0,0,False,False,1,3850,235,1.34
+bare_errors,c010_ratio,ratio,1,lookup,What was Exxon Mobil's net income in fiscal 2019?,14340.0,14340,True,False,True,False,1,0,0,False,False,2,2501,171,1.72
+bare_errors,c010_ratio,ratio,2,lookup,And its revenue that year?,264938.0,264938,True,False,True,False,2,0,0,False,False,3,5694,234,2.64
+bare_errors,c010_ratio,ratio,3,ratio,"So what was its net margin, in percent?",5.413,5.41,True,False,True,False,1,0,0,False,False,2,4702,143,1.55
+bare_errors,c011_unanswerable,unanswerable,1,lookup,What was Apple's cash and cash equivalents in fiscal 2020?,36010.0,36010,True,False,True,False,5,1,0,True,False,5,9732,1355,8.26
+bare_errors,c011_unanswerable,unanswerable,2,not_available,What was it back in 2017?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,1,0,True,False,3,11896,440,2.95
+bare_errors,c011_unanswerable,unanswerable,3,lookup,OK. What was its cash and cash equivalents in fiscal 2019?,39771.0,39771,True,False,True,False,1,0,0,False,False,2,9008,324,1.94
+bare_errors,c012_year_hop,year_hop,1,lookup,What was Amazon Com's operating income in fiscal 2020?,22899.0,22899,True,False,True,False,2,0,0,False,False,3,4703,196,2.5
+bare_errors,c012_year_hop,year_hop,2,lookup,And the year before?,14541.0,14541,True,False,True,False,1,0,0,False,False,2,4169,624,3.95
+bare_errors,c012_year_hop,year_hop,3,growth,What was the percentage change between those two years?,57.479,57.5,True,False,True,False,1,0,0,False,False,2,5560,118,1.54
+bare_errors,c013_company_hop,company_hop,1,lookup,What was Exxon Mobil's total assets in fiscal 2024?,453475.0,453475,True,False,True,False,1,0,0,False,False,2,2499,164,1.74
+bare_errors,c013_company_hop,company_hop,2,lookup,How about Apple?,344085.0,344085,True,False,True,False,2,0,0,False,False,3,5512,822,5.26
+bare_errors,c013_company_hop,company_hop,3,compare,Which of the two was higher?,XOM,XOM,True,False,True,False,0,0,0,False,False,1,2711,187,1.41
+bare_errors,c014_ratio,ratio,1,lookup,What was Universal Electronics's net income in fiscal 2020?,38.572,38.572,True,False,True,False,2,0,0,False,False,3,4753,215,2.68
+bare_errors,c014_ratio,ratio,2,lookup,And its revenue that year?,614.68,614.68,True,False,True,False,1,0,0,False,False,2,4212,161,1.69
+bare_errors,c014_ratio,ratio,3,ratio,"So what was its net margin, in percent?",6.275,6.28,True,False,True,False,1,0,0,False,False,2,4682,130,1.56
+bare_errors,c015_unanswerable,unanswerable,1,lookup,What was Pfizer's total liabilities in fiscal 2021?,104013.0,104013,True,False,True,False,2,0,0,False,False,3,4702,194,2.24
+bare_errors,c015_unanswerable,unanswerable,2,not_available,What about its operating income?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,3,2,0,True,False,4,8694,443,3.72
+bare_errors,c015_unanswerable,unanswerable,3,lookup,OK. What was its total liabilities in fiscal 2020?,90756.0,90756,True,False,True,False,1,0,0,False,False,2,5281,167,1.54
+bare_errors,c016_year_hop,year_hop,1,lookup,What was Apple's total assets in fiscal 2023?,353514.0,353514,True,False,True,False,2,0,0,False,False,3,4517,856,5.54
+bare_errors,c016_year_hop,year_hop,2,lookup,And the year before?,346747.0,346747,True,False,True,False,0,0,0,False,False,1,2402,176,1.24
+bare_errors,c016_year_hop,year_hop,3,growth,What was the percentage change between those two years?,1.952,1.95,True,False,True,False,1,0,0,False,False,2,5280,168,1.74
+bare_errors,c017_company_hop,company_hop,1,lookup,What was Alphabet's revenue in fiscal 2020?,182527.0,182527,True,False,True,False,2,0,0,False,False,3,4821,253,2.56
+bare_errors,c017_company_hop,company_hop,2,lookup,How about Coca Cola?,33014.0,33014,True,False,True,False,1,0,0,False,False,2,4262,161,1.6
+bare_errors,c017_company_hop,company_hop,3,compare,Which of the two was higher?,GOOGL,GOOGL,True,False,True,False,0,0,0,False,False,1,2311,155,1.05
+bare_errors,c018_ratio,ratio,1,lookup,What was Amazon Com's net income in fiscal 2019?,11588.0,11588,True,False,True,False,2,0,0,False,False,3,4696,194,2.31
+bare_errors,c018_ratio,ratio,2,lookup,And its revenue that year?,280522.0,280522,True,False,True,False,1,0,0,False,False,2,4174,166,1.62
+bare_errors,c018_ratio,ratio,3,ratio,"So what was its net margin, in percent?",4.131,4.13,True,False,True,False,1,0,0,False,False,2,4652,119,2.05
+bare_errors,c019_unanswerable,unanswerable,1,lookup,What was Johnson Johnson's cash and cash equivalents in fiscal 2023?,21859.0,21859,True,False,True,False,2,0,0,False,False,3,4890,273,2.4
+bare_errors,c019_unanswerable,unanswerable,2,not_available,What about its operating income?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,3,2,0,True,False,4,9114,516,4.01
+bare_errors,c019_unanswerable,unanswerable,3,lookup,OK. What was its cash and cash equivalents in fiscal 2022?,12889.0,12889,True,False,True,False,1,0,0,False,False,2,5640,161,1.7
+bare_errors,c020_year_hop,year_hop,1,lookup,What was Exxon Mobil's total liabilities in fiscal 2022?,166594.0,166594,True,False,True,False,1,0,0,False,False,2,2509,170,1.79
+bare_errors,c020_year_hop,year_hop,2,lookup,And the year before?,163240.0,163240,True,False,True,False,1,0,0,False,False,2,3105,188,1.91
+bare_errors,c020_year_hop,year_hop,3,growth,What was the percentage change between those two years?,2.055,2.05,True,False,True,False,1,0,0,False,False,2,3618,123,1.51
+bare_errors,c021_company_hop,company_hop,1,lookup,What was Nvidia's total liabilities in fiscal 2024?,32274.0,32274,True,False,True,False,2,0,0,False,False,3,4704,196,2.45
+bare_errors,c021_company_hop,company_hop,2,lookup,How about Microsoft?,231203.0,231203,True,False,True,False,2,0,0,False,False,3,6858,800,4.99
+bare_errors,c021_company_hop,company_hop,3,compare,Which of the two was higher?,MSFT,MSFT,True,False,True,False,0,0,0,False,False,1,3075,239,1.45
+bare_errors,c022_ratio,ratio,1,lookup,What was Universal Electronics's net income in fiscal 2021?,5.301,5.301,True,False,True,False,2,0,0,False,False,3,4809,244,2.76
+bare_errors,c022_ratio,ratio,2,lookup,And its revenue that year?,601.602,601.602,True,False,True,False,1,0,0,False,False,2,4270,155,1.56
+bare_errors,c022_ratio,ratio,3,ratio,"So what was its net margin, in percent?",0.881,0.88,True,False,True,False,1,0,0,False,False,2,4728,144,2.63
+bare_errors,c023_unanswerable,unanswerable,1,lookup,What was Pfizer's net income in fiscal 2024?,8031.0,8031,True,False,True,False,2,0,0,False,False,3,4851,266,3.0
+bare_errors,c023_unanswerable,unanswerable,2,not_available,What was it back in 2015?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,1,0,True,False,3,6893,416,3.68
+bare_errors,c023_unanswerable,unanswerable,3,lookup,OK. What was its net income in fiscal 2023?,2119.0,2119,True,False,True,False,0,0,0,False,False,1,2740,149,1.36
+bare_errors,c024_year_hop,year_hop,1,lookup,What was Microsoft's operating income in fiscal 2024?,109433.0,109433,True,False,True,False,1,0,0,False,False,2,2503,162,1.59
+bare_errors,c024_year_hop,year_hop,2,lookup,And the year before?,88523.0,88523,True,False,True,False,1,0,0,False,False,2,3093,162,1.56
+bare_errors,c024_year_hop,year_hop,3,growth,What was the percentage change between those two years?,23.621,23.6,True,False,True,False,1,0,0,False,False,2,3560,124,1.41
+bare_errors,c025_company_hop,company_hop,1,lookup,What was Microsoft's revenue in fiscal 2024?,245122.0,245122,True,False,True,False,2,0,0,False,False,3,4759,212,2.47
+bare_errors,c025_company_hop,company_hop,2,lookup,How about Exxon Mobil?,349585.0,349585,True,False,True,False,1,0,0,False,False,2,4224,163,1.56
+bare_errors,c025_company_hop,company_hop,3,compare,Which of the two was higher?,XOM,XOM,True,False,True,False,1,0,0,False,False,2,4747,205,1.92
+bare_errors,c026_ratio,ratio,1,lookup,What was Microsoft's net income in fiscal 2020?,44281.0,44281,True,False,True,False,1,0,0,False,False,2,2497,164,1.6
+bare_errors,c026_ratio,ratio,2,lookup,And its revenue that year?,143015.0,143015,True,False,True,False,1,0,0,False,False,2,3106,410,2.75
+bare_errors,c026_ratio,ratio,3,ratio,"So what was its net margin, in percent?",30.962,30.96,True,False,True,False,1,0,0,False,False,2,4072,120,1.55
+bare_errors,c027_unanswerable,unanswerable,1,lookup,What was Exxon Mobil's revenue in fiscal 2023?,344582.0,344582,True,False,True,False,2,0,0,False,False,3,4698,190,2.54
+bare_errors,c027_unanswerable,unanswerable,2,not_available,What about its operating income?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,3,2,0,True,False,4,8665,545,5.31
+bare_errors,c027_unanswerable,unanswerable,3,lookup,OK. What was its revenue in fiscal 2022?,413680.0,413680,True,False,True,False,1,0,0,False,False,2,5460,163,2.47
+bare_errors,c028_year_hop,year_hop,1,lookup,What was Alphabet's cash and cash equivalents in fiscal 2021?,20945.0,20945,True,False,True,False,2,0,0,False,False,3,4725,196,2.47
+bare_errors,c028_year_hop,year_hop,2,lookup,And the year before?,26465.0,26465,True,False,True,False,1,0,0,False,False,2,4202,169,1.98
+bare_errors,c028_year_hop,year_hop,3,growth,What was the percentage change between those two years?,-20.858,-20.86,True,False,True,False,1,0,0,False,False,2,4692,130,1.78
+bare_errors,c029_company_hop,company_hop,1,lookup,What was Alphabet's R&D expense in fiscal 2023?,45427.0,45427,True,False,True,False,2,0,0,False,False,3,4922,297,2.91
+bare_errors,c029_company_hop,company_hop,2,lookup,How about Nvidia?,8675.0,8675,True,False,True,False,1,0,0,False,False,2,4397,165,1.63
+bare_errors,c029_company_hop,company_hop,3,compare,Which of the two was higher?,GOOGL,GOOGL,True,False,True,False,0,0,0,False,False,1,2388,119,1.15
+bare_errors,c030_ratio,ratio,1,lookup,What was Coca Cola's net income in fiscal 2021?,9771.0,9771,True,False,True,False,2,0,0,False,False,3,4848,260,2.89
+bare_errors,c030_ratio,ratio,2,lookup,And its revenue that year?,38655.0,38655,True,False,True,False,1,0,0,False,False,2,4278,156,1.63
+bare_errors,c030_ratio,ratio,3,ratio,"So what was its net margin, in percent?",25.277,25.3,True,False,True,False,1,0,0,False,False,2,4716,118,1.41
+bare_errors,c031_unanswerable,unanswerable,1,lookup,What was Amazon Com's net income in fiscal 2022?,-2722.0,-2722,True,False,True,False,2,0,0,False,False,3,4699,423,3.46
+bare_errors,c031_unanswerable,unanswerable,2,not_available,What was it back in 2016?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,1,0,True,False,3,7390,689,4.46
+bare_errors,c031_unanswerable,unanswerable,3,lookup,OK. What was its net income in fiscal 2021?,33364.0,33364,True,False,True,False,0,0,0,False,False,1,3267,149,1.18
+bare_errors,c032_year_hop,year_hop,1,lookup,What was Microsoft's net income in fiscal 2021?,61271.0,61271,True,False,True,False,1,0,0,False,False,2,2497,160,1.81
+bare_errors,c032_year_hop,year_hop,2,lookup,And the year before?,44281.0,44281,True,False,True,False,1,0,0,False,False,2,3077,507,3.06
+bare_errors,c032_year_hop,year_hop,3,growth,What was the percentage change between those two years?,38.369,38.4,True,False,True,False,1,0,0,False,False,2,4232,121,1.89
+bare_errors,c033_company_hop,company_hop,1,lookup,What was Pfizer's revenue in fiscal 2021?,81288.0,81288,True,False,True,False,2,0,0,False,False,3,4751,217,2.43
+bare_errors,c033_company_hop,company_hop,2,lookup,How about Johnson Johnson?,78740.0,78740,True,False,True,False,1,0,0,False,False,2,4214,164,1.7
+bare_errors,c033_company_hop,company_hop,3,compare,Which of the two was higher?,PFE,PFE,True,False,True,False,0,0,0,False,False,1,2300,178,1.35
+bare_errors,c034_ratio,ratio,1,lookup,What was Johnson Johnson's net income in fiscal 2020?,14714.0,14714,True,False,True,False,2,0,0,False,False,3,4884,295,2.96
+bare_errors,c034_ratio,ratio,2,lookup,And its revenue that year?,82584.0,82584,True,False,True,False,1,0,0,False,False,2,4380,193,1.6
+bare_errors,c034_ratio,ratio,3,ratio,"So what was its net margin, in percent?",17.817,17.8,True,False,True,False,1,0,0,False,False,2,4912,124,1.72
+bare_errors,c035_unanswerable,unanswerable,1,lookup,What was Bank Of's revenue in fiscal 2020?,85528.0,85528,True,False,True,False,2,0,0,False,False,3,4755,265,2.67
+bare_errors,c035_unanswerable,unanswerable,2,not_available,What about its R&D expense?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,1,0,True,False,3,6537,359,3.08
+bare_errors,c035_unanswerable,unanswerable,3,lookup,OK. What was its revenue in fiscal 2019?,91244.0,91244,True,False,True,False,1,0,0,False,False,2,5206,164,1.54
+bare_errors,c036_year_hop,year_hop,1,lookup,What was Microsoft's revenue in fiscal 2022?,198270.0,198270,True,False,True,False,1,0,0,False,False,2,2515,169,1.75
+bare_errors,c036_year_hop,year_hop,2,lookup,And the year before?,168088.0,168088,True,False,True,False,1,0,0,False,False,2,3143,161,1.64
+bare_errors,c036_year_hop,year_hop,3,growth,What was the percentage change between those two years?,17.956,17.96,True,False,True,False,1,0,0,False,False,2,3620,183,1.7
+bare_errors,c037_company_hop,company_hop,1,lookup,What was Coca Cola's cash and cash equivalents in fiscal 2023?,9366.0,9366,True,False,True,False,2,0,0,False,False,3,4802,236,2.6
+bare_errors,c037_company_hop,company_hop,2,lookup,How about Nvidia?,7280.0,7280,True,False,True,False,1,0,0,False,False,2,4282,166,1.67
+bare_errors,c037_company_hop,company_hop,3,compare,Which of the two was higher?,KO,KO,True,False,True,False,0,0,0,False,False,1,2334,139,1.08
+bare_errors,c038_ratio,ratio,1,lookup,What was Johnson Johnson's net income in fiscal 2020?,14714.0,14714,True,False,True,False,2,0,0,False,False,3,4740,208,2.91
+bare_errors,c038_ratio,ratio,2,lookup,And its revenue that year?,82584.0,82584,True,False,True,False,1,0,0,False,False,2,4206,163,1.66
+bare_errors,c038_ratio,ratio,3,ratio,"So what was its net margin, in percent?",17.817,17.8,True,False,True,False,1,0,0,False,False,2,4678,124,1.43
+bare_errors,c039_unanswerable,unanswerable,1,lookup,What was Microsoft's diluted EPS in fiscal 2022?,9.65,9.65,True,False,True,False,3,1,0,True,False,4,6306,339,3.56
+bare_errors,c039_unanswerable,unanswerable,2,not_available,What was it back in 2014?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,4459,311,2.19
+bare_errors,c039_unanswerable,unanswerable,3,lookup,OK. What was its diluted EPS in fiscal 2021?,8.05,8.05,True,False,True,False,1,0,0,False,False,2,5185,150,1.61
+faults,c000_year_hop,year_hop,1,lookup,What was Walmart's revenue in fiscal 2021?,572754.0,572754,True,False,True,False,3,1,1,True,False,4,6726,323,3.45
+faults,c000_year_hop,year_hop,2,lookup,And the year before?,559151.0,559151,True,False,True,False,2,1,1,True,False,3,6847,262,2.35
+faults,c000_year_hop,year_hop,3,growth,What was the percentage change between those two years?,2.433,2.43,True,False,True,False,1,0,0,False,False,2,5182,122,1.61
+faults,c001_company_hop,company_hop,1,lookup,What was Jpmorgan Chase's net income in fiscal 2022?,37700.0,37700,True,False,True,False,2,0,0,False,False,3,4747,289,2.83
+faults,c001_company_hop,company_hop,2,lookup,How about Apple?,99803.0,99803,True,False,True,False,2,1,1,True,False,3,6697,288,2.69
+faults,c001_company_hop,company_hop,3,compare,Which of the two was higher?,AAPL,AAPL,True,False,True,False,0,0,0,False,False,1,2521,71,0.85
+faults,c002_ratio,ratio,1,lookup,What was Microsoft's net income in fiscal 2022?,72738.0,72738,True,False,True,False,2,1,0,True,False,3,4022,441,3.44
+faults,c002_ratio,ratio,2,lookup,And its revenue that year?,198270.0,198270,True,False,True,False,2,1,1,True,False,3,5902,296,2.53
+faults,c002_ratio,ratio,3,ratio,"So what was its net margin, in percent?",36.686,36.7,True,False,True,False,2,1,1,True,False,3,7087,174,2.51
+faults,c003_unanswerable,unanswerable,1,lookup,What was Universal Electronics's total assets in fiscal 2022?,504.163,504.163,True,False,True,False,2,0,0,False,False,3,4750,219,2.93
+faults,c003_unanswerable,unanswerable,2,not_available,What was it back in 2017?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,4200,245,2.08
+faults,c003_unanswerable,unanswerable,3,lookup,OK. What was its total assets in fiscal 2021?,510.348,510.348,True,False,True,False,1,0,0,False,False,2,4809,155,1.5
+faults,c004_year_hop,year_hop,1,lookup,What was Walmart's cash and cash equivalents in fiscal 2023?,9867.0,9867,True,False,True,False,2,0,0,False,False,3,4718,209,2.71
+faults,c004_year_hop,year_hop,2,lookup,And the year before?,8625.0,8625,True,False,True,False,1,0,0,False,False,2,4218,145,1.5
+faults,c004_year_hop,year_hop,3,growth,What was the percentage change between those two years?,14.4,14.4,True,False,True,False,1,0,0,False,False,2,4659,168,2.06
+faults,c005_company_hop,company_hop,1,lookup,What was Pfizer's revenue in fiscal 2019?,40905.0,40905,True,False,True,False,2,0,0,False,False,3,4775,220,2.5
+faults,c005_company_hop,company_hop,2,lookup,How about Amazon Com?,280522.0,280522,True,False,True,False,1,0,0,False,False,2,4256,160,2.2
+faults,c005_company_hop,company_hop,3,compare,Which of the two was higher?,AMZN,AMZN,True,False,True,False,0,0,0,False,False,1,2317,75,0.89
+faults,c006_ratio,ratio,1,lookup,What was Apple's net income in fiscal 2023?,96995.0,96995,True,False,True,False,1,0,0,False,False,2,2493,158,1.56
+faults,c006_ratio,ratio,2,lookup,And its revenue that year?,383285.0,383285,True,False,True,False,1,0,0,False,False,2,3090,159,1.7
+faults,c006_ratio,ratio,3,ratio,"So what was its net margin, in percent?",25.306,25.3,True,False,True,False,1,0,0,False,False,2,3554,134,1.63
+faults,c007_unanswerable,unanswerable,1,lookup,What was Microsoft's revenue in fiscal 2024?,245122.0,245122,True,False,True,False,3,1,1,True,False,4,6271,295,3.45
+faults,c007_unanswerable,unanswerable,2,not_available,What was it back in 2014?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,4453,255,2.14
+faults,c007_unanswerable,unanswerable,3,lookup,OK. What was its revenue in fiscal 2023?,211915.0,211915,True,False,True,False,1,0,0,False,False,2,5108,160,1.65
+faults,c008_year_hop,year_hop,1,lookup,What was Johnson Johnson's revenue in fiscal 2020?,82584.0,82584,True,False,True,False,3,1,1,True,False,4,6721,315,3.27
+faults,c008_year_hop,year_hop,2,lookup,And the year before?,82059.0,82059,True,False,True,False,2,1,1,True,False,3,6922,514,3.84
+faults,c008_year_hop,year_hop,3,growth,What was the percentage change between those two years?,0.64,0.64,True,False,True,False,2,1,1,True,False,3,8781,186,2.28
+faults,c009_company_hop,company_hop,1,lookup,What was Microsoft's cash and cash equivalents in fiscal 2020?,14432.0,14432,True,False,True,False,3,0,0,False,False,4,7499,989,6.36
+faults,c009_company_hop,company_hop,2,lookup,How about Pfizer?,1786.0,1786,True,False,True,False,1,0,0,False,False,2,6630,519,3.35
+faults,c009_company_hop,company_hop,3,compare,Which of the two was higher?,MSFT,MSFT,True,False,True,False,0,0,0,False,False,1,3861,221,1.41
+faults,c010_ratio,ratio,1,lookup,What was Exxon Mobil's net income in fiscal 2019?,14340.0,14340,True,False,True,False,2,0,0,False,False,3,4864,284,2.84
+faults,c010_ratio,ratio,2,lookup,And its revenue that year?,264938.0,264938,True,False,True,False,1,0,0,False,False,2,4334,171,1.66
+faults,c010_ratio,ratio,3,ratio,"So what was its net margin, in percent?",5.413,5.41,True,False,True,False,1,0,0,False,False,2,4802,123,2.15
+faults,c011_unanswerable,unanswerable,1,lookup,What was Apple's cash and cash equivalents in fiscal 2020?,36010.0,36010,True,False,True,False,5,3,2,True,False,6,10741,1290,8.63
+faults,c011_unanswerable,unanswerable,2,not_available,What was it back in 2017?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,6439,241,1.93
+faults,c011_unanswerable,unanswerable,3,lookup,OK. What was its cash and cash equivalents in fiscal 2019?,39771.0,39771,True,False,True,False,1,0,0,False,False,2,7247,313,2.14
+faults,c012_year_hop,year_hop,1,lookup,What was Amazon Com's operating income in fiscal 2020?,22899.0,22899,True,False,True,False,2,0,0,False,False,3,4867,279,2.94
+faults,c012_year_hop,year_hop,2,lookup,And the year before?,14541.0,14541,True,False,True,False,1,0,0,False,False,2,4335,155,1.76
+faults,c012_year_hop,year_hop,3,growth,What was the percentage change between those two years?,57.479,57.5,True,False,True,False,1,0,0,False,False,2,4788,122,2.1
+faults,c013_company_hop,company_hop,1,lookup,What was Exxon Mobil's total assets in fiscal 2024?,453475.0,453475,True,False,True,False,1,0,0,False,False,2,2499,164,1.76
+faults,c013_company_hop,company_hop,2,lookup,How about Apple?,344085.0,344085,True,False,True,False,2,0,0,False,False,3,5456,849,5.2
+faults,c013_company_hop,company_hop,3,compare,Which of the two was higher?,XOM,XOM,True,False,True,False,0,0,0,False,False,1,2751,353,2.13
+faults,c014_ratio,ratio,1,lookup,What was Universal Electronics's net income in fiscal 2020?,38.572,38.572,True,False,True,False,3,1,1,True,False,4,6096,254,3.43
+faults,c014_ratio,ratio,2,lookup,And its revenue that year?,614.68,614.68,True,False,True,False,1,0,0,False,False,2,4356,183,1.64
+faults,c014_ratio,ratio,3,ratio,"So what was its net margin, in percent?",6.275,6.28,True,False,True,False,1,0,0,False,False,2,4870,124,1.56
+faults,c015_unanswerable,unanswerable,1,lookup,What was Pfizer's total liabilities in fiscal 2021?,104013.0,104013,True,False,True,False,4,2,2,True,False,5,8752,424,4.33
+faults,c015_unanswerable,unanswerable,2,not_available,What about its operating income?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,4,3,2,True,False,5,12853,617,5.31
+faults,c015_unanswerable,unanswerable,3,lookup,OK. What was its total liabilities in fiscal 2020?,90756.0,90756,True,False,True,False,1,0,0,False,False,2,6367,168,1.29
+faults,c016_year_hop,year_hop,1,lookup,What was Apple's total assets in fiscal 2023?,353514.0,353514,True,False,True,False,2,0,0,False,False,3,4542,836,5.3
+faults,c016_year_hop,year_hop,2,lookup,And the year before?,346747.0,346747,True,False,True,False,0,0,0,False,False,1,2427,213,1.44
+faults,c016_year_hop,year_hop,3,growth,What was the percentage change between those two years?,1.952,1.95,True,False,True,False,1,0,0,False,False,2,5404,189,1.98
+faults,c017_company_hop,company_hop,1,lookup,What was Alphabet's revenue in fiscal 2020?,182527.0,182527,True,False,True,False,2,0,0,False,False,3,4883,284,2.87
+faults,c017_company_hop,company_hop,2,lookup,How about Coca Cola?,33014.0,33014,True,False,True,False,2,1,1,True,False,3,6648,263,2.54
+faults,c017_company_hop,company_hop,3,compare,Which of the two was higher?,GOOGL,GOOGL,True,False,True,False,0,0,0,False,False,1,2477,145,1.15
+faults,c018_ratio,ratio,1,lookup,What was Amazon Com's net income in fiscal 2019?,11588.0,11588,True,False,True,False,2,0,0,False,False,3,4832,254,2.71
+faults,c018_ratio,ratio,2,lookup,And its revenue that year?,280522.0,280522,True,False,True,False,1,0,0,False,False,2,4294,150,1.54
+faults,c018_ratio,ratio,3,ratio,"So what was its net margin, in percent?",4.131,4.13,True,False,True,False,1,0,0,False,False,2,4740,119,1.48
+faults,c019_unanswerable,unanswerable,1,lookup,What was Johnson Johnson's cash and cash equivalents in fiscal 2023?,21859.0,21859,True,False,True,False,2,0,0,False,False,3,4894,303,2.86
+faults,c019_unanswerable,unanswerable,2,not_available,What about its operating income?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,1,0,True,False,3,7078,456,3.75
+faults,c019_unanswerable,unanswerable,3,lookup,OK. What was its cash and cash equivalents in fiscal 2022?,12889.0,12889,True,False,True,False,2,1,1,True,False,3,9242,298,2.42
+faults,c020_year_hop,year_hop,1,lookup,What was Exxon Mobil's total liabilities in fiscal 2022?,166594.0,166594,True,False,True,False,2,0,0,False,False,3,4711,195,2.36
+faults,c020_year_hop,year_hop,2,lookup,And the year before?,163240.0,163240,True,False,True,False,1,0,0,False,False,2,4161,188,1.75
+faults,c020_year_hop,year_hop,3,growth,What was the percentage change between those two years?,2.055,2.05,True,False,True,False,3,2,2,True,False,4,9791,272,3.07
+faults,c021_company_hop,company_hop,1,lookup,What was Nvidia's total liabilities in fiscal 2024?,32274.0,32274,True,False,True,False,6,4,4,True,False,7,11680,461,5.6
+faults,c021_company_hop,company_hop,2,lookup,How about Microsoft?,231203.0,231203,True,False,True,False,2,0,0,False,False,3,8455,957,5.55
+faults,c021_company_hop,company_hop,3,compare,Which of the two was higher?,MSFT,MSFT,True,False,True,False,0,0,0,False,False,1,3825,194,0.95
+faults,c022_ratio,ratio,1,lookup,What was Universal Electronics's net income in fiscal 2021?,5.301,5.301,True,False,True,False,2,0,0,False,False,3,4767,212,2.45
+faults,c022_ratio,ratio,2,lookup,And its revenue that year?,601.602,601.602,True,False,True,False,1,0,0,False,False,2,4206,145,1.34
+faults,c022_ratio,ratio,3,ratio,"So what was its net margin, in percent?",0.881,0.88,True,False,True,False,1,0,0,False,False,2,4644,124,1.66
+faults,c023_unanswerable,unanswerable,1,lookup,What was Pfizer's net income in fiscal 2024?,8031.0,8031,True,False,True,False,2,0,0,False,False,3,4691,185,2.26
+faults,c023_unanswerable,unanswerable,2,not_available,What was it back in 2015?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,2,2,1,True,False,3,6498,384,2.87
+faults,c023_unanswerable,unanswerable,3,lookup,OK. What was its net income in fiscal 2023?,2119.0,2119,True,False,True,False,1,0,0,False,False,2,5093,158,1.44
+faults,c024_year_hop,year_hop,1,lookup,What was Microsoft's operating income in fiscal 2024?,109433.0,109433,True,False,True,False,3,2,2,True,False,4,5467,372,3.37
+faults,c024_year_hop,year_hop,2,lookup,And the year before?,88523.0,88523,True,False,True,False,1,0,0,False,False,2,3645,162,1.81
+faults,c024_year_hop,year_hop,3,growth,What was the percentage change between those two years?,23.621,23.6,True,False,True,False,3,2,2,True,False,4,8592,241,3.02
+faults,c025_company_hop,company_hop,1,lookup,What was Microsoft's revenue in fiscal 2024?,245122.0,245122,True,False,True,False,3,1,1,True,False,4,6088,236,2.92
+faults,c025_company_hop,company_hop,2,lookup,How about Exxon Mobil?,349585.0,349585,True,False,True,False,1,0,0,False,False,2,4338,164,1.65
+faults,c025_company_hop,company_hop,3,compare,Which of the two was higher?,XOM,XOM,True,False,True,False,0,0,0,False,False,1,2352,130,1.08
+faults,c026_ratio,ratio,1,lookup,What was Microsoft's net income in fiscal 2020?,44281.0,44281,True,False,True,False,1,0,0,False,False,2,2497,154,1.74
+faults,c026_ratio,ratio,2,lookup,And its revenue that year?,143015.0,143015,True,False,True,False,1,0,0,False,False,2,3086,153,1.71
+faults,c026_ratio,ratio,3,ratio,"So what was its net margin, in percent?",30.962,30.96,True,False,True,False,1,0,0,False,False,2,3538,158,1.8
+faults,c027_unanswerable,unanswerable,1,lookup,What was Exxon Mobil's revenue in fiscal 2023?,344582.0,344582,True,False,True,False,2,0,0,False,False,3,4698,190,2.26
+faults,c027_unanswerable,unanswerable,2,not_available,What about its operating income?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,4073,297,2.33
+faults,c027_unanswerable,unanswerable,3,lookup,OK. What was its revenue in fiscal 2022?,413680.0,413680,True,False,True,False,1,0,0,False,False,2,4876,163,1.54
+faults,c028_year_hop,year_hop,1,lookup,What was Alphabet's cash and cash equivalents in fiscal 2021?,20945.0,20945,True,False,True,False,2,0,0,False,False,3,4725,200,2.48
+faults,c028_year_hop,year_hop,2,lookup,And the year before?,26465.0,26465,True,False,True,False,1,0,0,False,False,2,4210,173,1.59
+faults,c028_year_hop,year_hop,3,growth,What was the percentage change between those two years?,-20.858,-20.86,True,False,True,False,1,0,0,False,False,2,4708,130,2.21
+faults,c029_company_hop,company_hop,1,lookup,What was Alphabet's R&D expense in fiscal 2023?,45427.0,45427,True,False,True,False,2,0,0,False,False,3,4898,285,2.92
+faults,c029_company_hop,company_hop,2,lookup,How about Nvidia?,8675.0,8675,True,False,True,False,1,0,0,False,False,2,4373,165,1.64
+faults,c029_company_hop,company_hop,3,compare,Which of the two was higher?,GOOGL,GOOGL,True,False,True,False,0,0,0,False,False,1,2376,176,1.21
+faults,c030_ratio,ratio,1,lookup,What was Coca Cola's net income in fiscal 2021?,9771.0,9771,True,False,True,False,3,1,1,True,False,4,6809,344,3.16
+faults,c030_ratio,ratio,2,lookup,And its revenue that year?,38655.0,38655,True,False,True,False,1,0,0,False,False,2,4512,157,1.43
+faults,c030_ratio,ratio,3,ratio,"So what was its net margin, in percent?",25.277,25.28,True,False,True,False,1,0,0,False,False,2,4952,122,1.47
+faults,c031_unanswerable,unanswerable,1,lookup,What was Amazon Com's net income in fiscal 2022?,-2722.0,-2722,True,False,True,False,2,0,0,False,False,3,4699,374,3.27
+faults,c031_unanswerable,unanswerable,2,not_available,What was it back in 2016?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,4446,207,1.81
+faults,c031_unanswerable,unanswerable,3,lookup,OK. What was its net income in fiscal 2021?,33364.0,33364,True,False,True,False,2,1,1,True,False,3,7759,272,2.34
+faults,c032_year_hop,year_hop,1,lookup,What was Microsoft's net income in fiscal 2021?,61271.0,61271,True,False,True,False,2,1,0,True,False,3,4019,270,2.51
+faults,c032_year_hop,year_hop,2,lookup,And the year before?,44281.0,44281,True,False,True,False,2,1,1,True,False,3,5356,254,2.46
+faults,c032_year_hop,year_hop,3,growth,What was the percentage change between those two years?,38.369,38.4,True,False,True,False,1,0,0,False,False,2,4178,622,3.84
+faults,c033_company_hop,company_hop,1,lookup,What was Pfizer's revenue in fiscal 2021?,81288.0,81288,True,False,True,False,2,0,0,False,False,3,4771,228,2.92
+faults,c033_company_hop,company_hop,2,lookup,How about Johnson Johnson?,78740.0,78740,True,False,True,False,2,1,1,True,False,3,6508,269,2.39
+faults,c033_company_hop,company_hop,3,compare,Which of the two was higher?,PFE,PFE,True,False,True,False,1,0,0,False,False,2,5066,216,1.69
+faults,c034_ratio,ratio,1,lookup,What was Johnson Johnson's net income in fiscal 2020?,14714.0,14714,True,False,True,False,2,0,0,False,False,3,4740,223,2.5
+faults,c034_ratio,ratio,2,lookup,And its revenue that year?,82584.0,82584,True,False,True,False,2,1,1,True,False,3,6508,298,2.73
+faults,c034_ratio,ratio,3,ratio,"So what was its net margin, in percent?",17.817,17.8,True,False,True,False,1,0,0,False,False,2,5044,124,1.4
+faults,c035_unanswerable,unanswerable,1,lookup,What was Bank Of's revenue in fiscal 2020?,85528.0,85528,True,False,True,False,3,1,1,True,False,4,6727,411,3.66
+faults,c035_unanswerable,unanswerable,2,not_available,What about its R&D expense?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,4581,190,2.21
+faults,c035_unanswerable,unanswerable,3,lookup,OK. What was its revenue in fiscal 2019?,91244.0,91244,True,False,True,False,1,0,0,False,False,2,5170,162,1.65
+faults,c036_year_hop,year_hop,1,lookup,What was Microsoft's revenue in fiscal 2022?,198270.0,198270,True,False,True,False,2,1,1,True,False,3,3925,400,3.4
+faults,c036_year_hop,year_hop,2,lookup,And the year before?,168088.0,168088,True,False,True,False,2,1,1,True,False,3,5659,288,2.52
+faults,c036_year_hop,year_hop,3,growth,What was the percentage change between those two years?,17.956,17.96,True,False,True,False,1,0,0,False,False,2,4468,413,2.78
+faults,c037_company_hop,company_hop,1,lookup,What was Coca Cola's cash and cash equivalents in fiscal 2023?,9366.0,9366,True,False,True,False,2,0,0,False,False,3,4722,195,2.41
+faults,c037_company_hop,company_hop,2,lookup,How about Nvidia?,7280.0,7280,True,False,True,False,1,0,0,False,False,2,4200,166,1.73
+faults,c037_company_hop,company_hop,3,compare,Which of the two was higher?,KO,KO,True,False,True,False,0,0,0,False,False,1,2293,204,1.58
+faults,c038_ratio,ratio,1,lookup,What was Johnson Johnson's net income in fiscal 2020?,14714.0,14714,True,False,True,False,2,0,0,False,False,3,4742,210,2.42
+faults,c038_ratio,ratio,2,lookup,And its revenue that year?,82584.0,82584,True,False,True,False,2,1,1,True,False,3,6469,268,2.56
+faults,c038_ratio,ratio,3,ratio,"So what was its net margin, in percent?",17.817,17.8,True,False,True,False,3,2,2,True,False,4,10269,253,3.14
+faults,c039_unanswerable,unanswerable,1,lookup,What was Microsoft's diluted EPS in fiscal 2022?,9.65,9.65,True,False,True,False,2,1,0,True,False,3,4013,321,3.28
+faults,c039_unanswerable,unanswerable,2,not_available,What was it back in 2014?,NOT_AVAILABLE,NOT_AVAILABLE,True,True,True,False,1,1,0,True,False,2,3479,318,2.37
+faults,c039_unanswerable,unanswerable,3,lookup,OK. What was its diluted EPS in fiscal 2021?,8.05,8.05,True,False,True,False,1,0,0,False,False,2,4317,177,1.64
