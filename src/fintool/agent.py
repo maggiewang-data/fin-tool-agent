@@ -83,4 +83,8 @@ def _block_to_dict(b) -> dict:
         return {"type": "text", "text": b.text}
     if b.type == "tool_use":
         return {"type": "tool_use", "id": b.id, "name": b.name, "input": dict(b.input)}
-    return {"type": b.type}
+    # Thinking blocks (and anything newer) must go back to the API exactly as
+    # received, signature included, or the next request is rejected.
+    if hasattr(b, "model_dump"):
+        return b.model_dump(exclude_none=True)
+    return dict(vars(b))
